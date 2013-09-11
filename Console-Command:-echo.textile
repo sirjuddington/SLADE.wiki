@@ -1,6 +1,6 @@
 h4. Arguments
 
-1. @text@: string
+# @text@: string
 
 h4. Description
 
