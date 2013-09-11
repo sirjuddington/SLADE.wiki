@@ -1,1 +1,1 @@
-Welcome to the SLADE wiki!
+![SLADE Logo](http://slade.mancubus.net/images/title.png)
