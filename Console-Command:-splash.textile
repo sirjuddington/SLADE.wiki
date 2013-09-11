@@ -1,0 +1,7 @@
+h4. Arguments
+
+1. @text@ (optional) - The text to show on the splash window
+
+h4. Description
+
+Displays or hides the splash window. If @text@ is specified it is shown on the splash window, otherwise the window is hidden.
