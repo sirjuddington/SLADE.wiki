@@ -1,16 +1,21 @@
 This section will detail how to compile SLADE in Ubuntu (and probably anything else using apt-get, like Debian). This method has been tested on a fresh install of Ubuntu 13.04 and should work fine.
 
-(TODO: add step to set up additional repos)
+h3. Step 1: Set up additional repositories for required libraries
 
-h3. Step 1: Download and install the required libraries and tools
+Firstly, before downloading the required libraries, we need to set up some additional repositories so that the right versions are downloaded. Currently this is so that we get SFML 2 instead of 1.6. Open a terminal window and type the following lines:
+
+bc. sudo apt-add-repository ppa:sonkun/sfml-stable
+apt-get update
+
+h3. Step 2: Download and install the required libraries and tools
 
 First things first, we'll need to install all the libraries and tools required by SLADE and wxWidgets. Open a terminal window and type the following line:
 
 bc. sudo apt-get install subversion build-essential libgtk2.0-dev libglew1.6-dev libfreeimage-dev libftgl-dev libfluidsynth-dev libsfml-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libgconf2-dev freeglut3-dev cmake libmodplug
 
-If any of the above libraries can't be found, try running 'apt-cache search <libname>', as the library name may have changed or updated since this was written.
+If any of the above libraries can't be found, try running 'apt-cache search &lt;libname&gt;', as the library name may have changed or updated since this was written.
 
-h3. Step 2: Compile and install wxWidgets from SVN
+h3. Step 3: Compile and install wxWidgets from SVN
 
 Now we have to compile and install wxWidgets, because as of now SLADE requires wxWidgets v2.9.2+, which currently isn't available in the debian/ubuntu package repositories.
 
@@ -32,7 +37,7 @@ _* To make compilation faster if you have a multi-core CPU, you can replace the 
 
 Hopefully everything goes right here. This has been tested on a fresh install of Ubuntu 13.04, but may not work on earlier or later versions (should, though).
 
-h3. Step 3: Download and compile SLADE from the GitHub repository
+h3. Step 4: Download and compile SLADE from the GitHub repository
 
 The last step is to download the SLADE sources from GitHub and compile them. First up, open Terminal and cd to some directory (or you can just use home if you want). Then enter the following line:
 
