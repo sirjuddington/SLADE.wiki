@@ -1,6 +1,6 @@
 h4. Arguments
 
-1. @text@ - The text to print
+1. @text@ - string
 
 h4. Description
 
