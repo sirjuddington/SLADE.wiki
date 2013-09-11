@@ -1,4 +1,4 @@
-[[SLADE]] features a console which serves two main purposes:
+SLADE features a console which serves two main purposes:
 * Log certain events and actions, which can be useful for troubleshooting
 * Offer an interface to use certain obscure or usually not useful commands
 
