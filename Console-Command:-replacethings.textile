@@ -1,0 +1,8 @@
+h4. Arguments
+
+1. @oldthing@ - number
+2. @newthing@ - number
+
+h4. Description
+
+Replaces all instances of @oldthing@ types with @newthing@ for _all_ maps in the current archive. Does not currently work for UDMF maps.
