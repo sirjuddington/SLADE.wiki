@@ -1,1 +1,0 @@
-![SLADE Logo](http://slade.mancubus.net/images/title.png)
