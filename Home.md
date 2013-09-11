@@ -1,4 +1,4 @@
-![SLADE Logo](http://slade.mancubus.net/images/title.png)
+[[/Images/logo.png|align=center]]
 
 ### Basic Topics
 [[Installation]] - Information about downloading and installing SLADE  
