@@ -1,7 +1,7 @@
 h4. Arguments
 
-1. @typename@: string _(optional)_
-2. @force@: keyword _(optional)_
+# @typename@: string _(optional)_
+# @force@: keyword _(optional)_
 
 h4. Description
 
