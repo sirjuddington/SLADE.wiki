@@ -1,6 +1,6 @@
 h4. Arguments
 
-1. @text@ (optional) - The text to show on the splash window
+1. @text@: string _(optional)_
 
 h4. Description
 
