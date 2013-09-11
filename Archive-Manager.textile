@@ -1,6 +1,6 @@
-The *Archive Manager* helps you handle archives. It is toggled with Ctrl-1 or through the "View" menu. It can be in a free-floating window or docked to the main window.
+[[/Images/archive_manager.png|align=left|float]]The *Archive Manager* helps you handle archives. It is toggled with Ctrl-1 or through the "View" menu. It can be in a free-floating window or docked to the main window.
 
-The archive manager offers four tabs for its four main functions:
+The archive manager offers two tabs for its three main functions:
 
 h3. Archives Tab
 
