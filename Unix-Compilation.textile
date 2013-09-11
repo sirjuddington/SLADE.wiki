@@ -1,7 +1,7 @@
 h3. Required Libraries
 
 To compile SLADE3 on unix based systems, the following libraries are required:
-* "wxWidgets":http://wxwidgets.org 2.9 (NOT 2.8): As wxWidgets 2.9 is not currently considered 'stable', there may not be a package for it in package-based distros, and it will have to be compiled itself. When compiling wxWidgets, the extra option --with-opengl is needed when ./configure-ing, or else GLCanvas support will not be enabled, which SLADE3 requires. Instructions for compiling wxWidgets can be found in "docs/gtk/install.txt" in the wxWidgets tarball. See the step-by-step Ubuntu compilation section for more info.
+* "wxWidgets":http://wxwidgets.org 2.9 (NOT 2.8): As wxWidgets 2.9 is not currently considered 'stable', there may not be a package for it in package-based distros, and it will have to be compiled itself. When compiling wxWidgets, the extra option --with-opengl is needed when ./configure-ing, or else GLCanvas support will not be enabled, which SLADE3 requires. Instructions for compiling wxWidgets can be found in "docs/gtk/install.txt" in the wxWidgets tarball. See the "step-by-step Ubuntu compilation":https://github.com/sirjuddington/SLADE/wiki/Ubuntu-Step-by-Step-Compilation section for more info.
 * "FreeImage":http://freeimage.sourceforge.net/: It is recommended to download/compile/install the latest version of FreeImage from the website, as compilation is very simple and the version in the package manager may be out of date.
 * "SFML":http://sfml-dev.org v2.0: Packages and compilation instructions can be found on the SFML website. Make sure to install v2.0 and not any earlier or later version.
 * "FluidSynth":http://sourceforge.net/apps/trac/fluidsynth/ v1.1.3.
