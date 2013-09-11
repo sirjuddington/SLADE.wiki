@@ -1,7 +1,7 @@
 h4. Arguments
 
-1. @oldtexture@ - The old texture to replace
-2. @newtexture@ - The new texture to replace the old
+1. @oldtexture@ - string
+2. @newtexture@ - string
 
 h4. Description
 
