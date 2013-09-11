@@ -1,7 +1,7 @@
 h4. Arguments
 
-1. @oldtexture@: string
-2. @newtexture@: string
+# @oldtexture@: string
+# @newtexture@: string
 
 h4. Description
 
