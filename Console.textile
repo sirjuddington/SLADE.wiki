@@ -30,11 +30,8 @@ h4. Entry
 These commands act on the currently selected entry
 
 * [[addimfheader|Console-Command:-addimfheader]]
-* [[lookupdat|Console-Command:-lookupdat]]
 * [[palconv|Console-Command:-palconv]]
-* [[palettedat|Console-Command:-palettedat]]
 * [[size|Console-Command:-size]]
-* [[tablesdat|Console-Command:-tablesdat]]
 * [[type|Console-Command:-type]]
 
 h4. Graphics
@@ -45,3 +42,9 @@ These commands act on the currently selected gfx entry
 * [[imgconv|Console-Command:-imgconv]]
 * [[mirror|Console-Command:-mirror]]
 * [[rotate|Console-Command:-rotate]]
+
+h4. Build Engine tools
+
+* [[lookupdat|Console-Command:-lookupdat]]
+* [[palettedat|Console-Command:-palettedat]]
+* [[tablesdat|Console-Command:-tablesdat]]
