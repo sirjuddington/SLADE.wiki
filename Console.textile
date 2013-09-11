@@ -8,7 +8,7 @@ Warning: console commands are for users who know what they are doing. If used in
 
 Many console commands apply to the entry or entries currently selected in the entry list panel. Some apply only to one selected entry (notably, all those that modify an image, which will only work if said image is being displayed in the entry panel). Others are more general.
 
-h3. Console Commands
+h2. Console Commands
 
 Below is a list of valid console commands, with descriptions of the commands and the arguments they take. As this list is not likely to be always be complete, for a full list of console commands, type @cmdlist@ in the SLADE console.
 
