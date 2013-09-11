@@ -14,37 +14,37 @@ Below is a list of valid console commands, with descriptions of the commands and
 
 h4. General
 
-* [[echo|Console-Command:-echo]]
-* [[splash|Console-Command:-splash]]
+* [[echo|echo-Console-Command]]
+* [[splash|splash-Console-Command]]
 
 h4. Archive
 
 These commands act on the currently open archive (ie. the currently selected archive tab)
 
-* [[replacespecials|Console-Command:-replacespecials]]
-* [[replacetextures|Console-Command:-replacetextures]]
-* [[replacethings|Console-Command:-replacethings]]
+* [[replacespecials|replacespecials-Console-Command]]
+* [[replacetextures|replacetextures-Console-Command]]
+* [[replacethings|replacethings-Console-Command]]
 
 h4. Entry
 
 These commands act on the currently selected entry
 
-* [[addimfheader|Console-Command:-addimfheader]]
-* [[palconv|Console-Command:-palconv]]
-* [[size|Console-Command:-size]]
-* [[type|Console-Command:-type]]
+* [[addimfheader|addimfheader-Console-Command]]
+* [[palconv|palconv-Console-Command]]
+* [[size|size-Console-Command]]
+* [[type|type-Console-Command]]
 
 h4. Graphics
 
 These commands act on the currently selected gfx entry
 
-* [[crop|Console-Command:-crop]]
-* [[imgconv|Console-Command:-imgconv]]
-* [[mirror|Console-Command:-mirror]]
-* [[rotate|Console-Command:-rotate]]
+* [[crop|crop-Console-Command]]
+* [[imgconv|imgconv-Console-Command]]
+* [[mirror|mirror-Console-Command]]
+* [[rotate|rotate-Console-Command]]
 
 h4. Build Engine tools
 
-* [[lookupdat|Console-Command:-lookupdat]]
-* [[palettedat|Console-Command:-palettedat]]
-* [[tablesdat|Console-Command:-tablesdat]]
+* [[lookupdat|lookupdat-Console-Command]]
+* [[palettedat|palettedat-Console-Command]]
+* [[tablesdat|tablesdat-Console-Command]]
