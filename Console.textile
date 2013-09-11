@@ -1,3 +1,5 @@
+[[/Images/console.png|align=center]]
+
 SLADE features a console which serves two main purposes:
 * Log certain events and actions, which can be useful for troubleshooting
 * Offer an interface to use certain obscure or usually not useful commands
@@ -14,13 +16,17 @@ Below is a list of valid console commands, with descriptions of the commands and
 
 h4. General
 
+* [[cmdlist|cmdlist-Console-Command]]
 * [[echo|echo-Console-Command]]
+* [[open|open-Console-Command]]
+* [[run|run-Console-Command]]
 * [[splash|splash-Console-Command]]
 
 h4. Archive
 
 These commands act on the currently open archive (ie. the currently selected archive tab)
 
+* [[cd|cd-Console-Command]]
 * [[replacespecials|replacespecials-Console-Command]]
 * [[replacetextures|replacetextures-Console-Command]]
 * [[replacethings|replacethings-Console-Command]]
@@ -31,6 +37,7 @@ These commands act on the currently selected entry
 
 * [[addimfheader|addimfheader-Console-Command]]
 * [[palconv|palconv-Console-Command]]
+* [[ren|ren-Console-Command]]
 * [[size|size-Console-Command]]
 * [[type|type-Console-Command]]
 
@@ -45,6 +52,14 @@ These commands act on the currently selected gfx entry
 
 h4. Build Engine tools
 
+These commands perform various operations on Build engine data
+
 * [[lookupdat|lookupdat-Console-Command]]
 * [[palettedat|palettedat-Console-Command]]
 * [[tablesdat|tablesdat-Console-Command]]
+
+h4. Map Editor
+
+These commands act on the currently open map
+
+* [[m_show_item|m_show_item-Console-Command]]
