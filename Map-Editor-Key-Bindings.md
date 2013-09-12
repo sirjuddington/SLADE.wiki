@@ -1,12 +1,12 @@
 ## Contents
-1. [General](#general)
-1. [General 2D Mode](#general-2d-mode)
-1. [Lines Mode](#lines-mode)
-1. [Sectors Mode](#sectors-mode)
-1. [Things Mode](#things-mode)
-1. [General 3D Mode](#general-3d-mode)
-1. [3D Mode Camera](#3d-mode-camera)
-1. [3D Mode Light Level](#3d-mode-light-level)
+1. [General](map-editor-key-bindings#general)
+1. [General 2D Mode](map-editor-key-bindings#general-2d-mode)
+1. [Lines Mode](map-editor-key-bindings#lines-mode)
+1. [Sectors Mode](map-editor-key-bindings#sectors-mode)
+1. [Things Mode](map-editor-key-bindings#things-mode)
+1. [General 3D Mode](map-editor-key-bindings#general-3d-mode)
+1. [3D Mode Camera](map-editor-key-bindings#3d-mode-camera)
+1. [3D Mode Light Level](map-editor-key-bindings#3d-mode-light-level)
 
 ## General
 | Action  | Default Keys | Description |
