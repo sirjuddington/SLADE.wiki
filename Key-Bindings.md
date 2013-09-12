@@ -1,6 +1,6 @@
 This page lists all the available keyboard shortcuts in SLADE, their default bindings, and where they are used.
 
-**[[Map Editor Key Bindings]]** - As the map editor has many different keyboard shortcuts, they are listed on a separate page.
+**[[Map Editor Key Bindings]]** - As the [[map editor]] has many different keyboard shortcuts, they are listed on a separate page.
 
 ## General
 | Action  | Default Keys | Description |
@@ -12,7 +12,7 @@ Select All | `Ctrl`+`A` |
 
 
 ## Entry List
-These shortcuts can be used while the entry list is focused.
+These shortcuts can be used while the [[entry list]] is focused.
 
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
@@ -27,7 +27,7 @@ Export Entry | `Ctrl`+`E` |
 Up one directory | `Backspace` | 
 
 ## Text Editor
-These shortcuts can be used in the text editor
+These shortcuts can be used in the [[text editor]]
 
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
@@ -38,7 +38,7 @@ Find next | `F3` |
 Jump to | `Ctrl`+`J` | 
 
 ## Texture Editor
-These shortcuts can be used in the texture editor
+These shortcuts can be used in the [[texture editor]]
 
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
