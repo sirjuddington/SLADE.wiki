@@ -9,6 +9,8 @@
 1. [3D Mode Light Level](map-editor-key-bindings#3d-mode-light-level)
 
 ## General
+These shortcuts are either situational or can be used no matter what the current edit mode is.
+
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
 Accept edit | `Enter` | 
@@ -17,6 +19,8 @@ Toggle 3d mode | `Q` |
 Take Screenshot | `Ctrl`+`Shift`+`P` | 
 
 ## General 2D Mode
+These shortcuts can be used in any 2D editing mode (Vertices, Lines, Sectors or Things)
+
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
 Clear selection | `C` | 
@@ -49,6 +53,8 @@ Copy object properties | `Ctrl`+`Shift`+`C` |
 Paste object properties | `Ctrl`+`Shift`+`V` | 
 
 ## Lines Mode
+These shortcuts can only be used when in lines edit mode
+
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
 Change texture(s) | `Ctrl`+`T` | Opens the [[quick texture selector|Quick-Texture-Selector-(Line)]]
@@ -57,6 +63,8 @@ Flip line(s) but not sides | `Shift`+`F` |
 Begin tag edit | `Shift`+`T` | 
 
 ## Sectors Mode
+These shortcuts can only be used when in sectors edit mode
+
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
 Light level up 16 | `'` | If the map is in [[UDMF]] format with [[ZDoom extensions|ZDoom-UDMF-Extensions]] enabled, the behaviour changes depending on the [[sector edit mode]]:<br><li> Normal: Changes the sector light level<br><li> Floors: Changes the floor light level<br><li> Ceilings: Changes the ceiling light level
@@ -80,6 +88,8 @@ Join sectors | `J` |
 Join sectors (keep lines) | `Shift`+`J` | 
 
 ## Things Mode
+These shortcuts can only be used when in things edit mode
+
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
 Change type | `Ctrl`+`T` | Opens the [[thing type browser]] for the currently selected thing(s)
