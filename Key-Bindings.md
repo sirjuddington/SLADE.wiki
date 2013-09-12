@@ -1,7 +1,6 @@
 This page lists all the available keyboard shortcuts in SLADE, their default bindings, and where they are used.
 
-**[[Map Editor Key Bindings]]**  
-As the map editor has many different keyboard shortcuts, they are listed on a separate page.
+**[[Map Editor Key Bindings]]** - As the map editor has many different keyboard shortcuts, they are listed on a separate page.
 
 ## General
 | Action  | Default Keys | Description |
