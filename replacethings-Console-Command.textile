@@ -6,3 +6,5 @@ h4. Arguments
 h4. Description
 
 Replaces all instances of @oldthing@ types with @newthing@ for _all_ maps in the current archive. Does not currently work for UDMF maps.
+
+"&larr; Back to Console Commands":Console#console-commands

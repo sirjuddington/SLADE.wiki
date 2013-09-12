@@ -12,3 +12,5 @@ Extracts the component parts of the selected entry which should be the @LOOKUP.D
 * @TITLEPAL.PAL@
 * @3DREALMS.PAL@
 * @ENDINPAL.PAL@
+
+"&larr; Back to Console Commands":Console#console-commands

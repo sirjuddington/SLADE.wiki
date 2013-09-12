@@ -8,3 +8,5 @@ h4. Arguments
 h4. Description
 
 Crops the currently selected image between (@left@, @top@) and (@right@, @bottom@).
+
+"&larr; Back to Console Commands":Console#console-commands

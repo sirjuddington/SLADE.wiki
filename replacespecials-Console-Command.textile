@@ -18,3 +18,5 @@ h4. Description
 Replaces the given old line special @oldspecial@ (and thing special too if appropriate to map format) in _all_ maps in the current archive with @newspecial@. Optionally, args can also be replaced, as long as the args match (if @oldarg2@ is specified then @newarg2@ must also be specified).
 
 Does not currently work for UDMF format maps.
+
+"&larr; Back to Console Commands":Console#console-commands

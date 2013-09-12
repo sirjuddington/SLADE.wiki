@@ -5,3 +5,5 @@ h4. Arguments
 h4. Description
 
 Prints @text@ to the console/log
+
+"&larr; Back to Console Commands":Console#console-commands

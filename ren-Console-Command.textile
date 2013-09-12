@@ -6,3 +6,5 @@ h4. Arguments
 h4. Description
 
 Renames all entries matching @oldname@ to @newname@, following similar rules to the normal rename feature in SLADE (eg. @newname@ can contain wildcards (*))
+
+"&larr; Back to Console Commands":Console#console-commands

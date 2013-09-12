@@ -5,3 +5,5 @@ h4. Arguments
 h4. Description
 
 Displays or hides the splash window. If @text@ is specified it is shown on the splash window, otherwise the window is hidden.
+
+"&larr; Back to Console Commands":Console#console-commands
