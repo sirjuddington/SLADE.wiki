@@ -11,7 +11,7 @@
 1. [3D Mode Scaling](map-editor-key-bindings#3d-mode-scaling)
 1. [3D Mode Walls](map-editor-key-bindings#3d-mode-walls)
 1. [3D Mode Flats](map-editor-key-bindings#3d-mode-flats)
-1. [3D Mode Flats](map-editor-key-bindings#3d-mode-things)
+1. [3D Mode Things](map-editor-key-bindings#3d-mode-things)
 
 ## General
 These shortcuts are either situational or can be used no matter what the current edit mode is.
