@@ -7,6 +7,11 @@
 1. [General 3D Mode](map-editor-key-bindings#general-3d-mode)
 1. [3D Mode Camera](map-editor-key-bindings#3d-mode-camera)
 1. [3D Mode Light Level](map-editor-key-bindings#3d-mode-light-level)
+1. [3D Mode Offsets](map-editor-key-bindings#3d-mode-offsets)
+1. [3D Mode Scaling](map-editor-key-bindings#3d-mode-scaling)
+1. [3D Mode Walls](map-editor-key-bindings#3d-mode-walls)
+1. [3D Mode Flats](map-editor-key-bindings#3d-mode-flats)
+1. [3D Mode Flats](map-editor-key-bindings#3d-mode-things)
 
 ## General
 These shortcuts are either situational or can be used no matter what the current edit mode is.
@@ -131,4 +136,56 @@ Sector light level up 16 | `'` |
 Sector light level up 1 | `Shift`+`'` | 
 Sector light level down 16 | `;` | 
 Sector light level down 1 | `Shift`+`;` | 
-Toggle linked flat light levels | `Ctrl`+`L` | Only has an effect if the map format is [[UDMF]] with [[ZDoom extensions|ZDoom-UDMF-Extensions]] enabled. When flat light levels are unlinked, the above shortcuts will behave differently depending on what is hilighted:<br><li>Floor: Change floor light level<br><li>Ceiling: Change ceiling light level<br><li>Wall: Change sector light level
+Toggle linked flat light levels | `Ctrl`+`L` | Only has an effect if the map format is [[UDMF]] with [[ZDoom extensions|ZDoom-UDMF-Extensions]] enabled.<br>When flat light levels are unlinked, the above shortcuts will behave differently depending on what is hilighted:<br><li>Floor: Change floor light level<br><li>Ceiling: Change ceiling light level<br><li>Wall: Change sector light level
+
+## 3D Mode Offsets
+Note: Numpad keys assume NumLock is on
+
+| Action  | Default Keys | Description |
+|:--------|:------------:|:------------|
+X offset up 8 | `Numpad 4` | 
+X offset up 1 | `Shift`+`Numpad 4` | 
+X offset down 8 | `Numpad 6` | 
+X offset down 1 | `Shift`+`Numpad 6` | 
+Y offset up 8 | `Numpad 8` | 
+Y offset up 1 | `Shift`+`Numpad 8` | 
+Y offset down 8 | `Numpad 2` | 
+Y offset down 1 | `Shift`+`Numpad 2` | 
+
+## 3D Mode Scaling
+| Action  | Default Keys | Description |
+|:--------|:------------:|:------------|
+X scale up (large) | `Ctrl`+`Numpad 4` | 
+X scale up (small) | `Ctrl`+`Shift`+`Numpad 4` | 
+X scale down (large) | `Ctrl`+`Numpad 6` | 
+X scale down (small) | `Ctrl`+`Shift`+`Numpad 6` | 
+Y scale up (large) | `Ctrl`+`Numpad 8` | 
+Y scale up (small) | `Ctrl`+`Shift`+`Numpad 8` | 
+Y scale down (large) | `Ctrl`+`Numpad 2` | 
+Y scale down (small) | `Ctrl`+`Shift`+`Numpad 2` | 
+
+## 3D Mode Walls
+| Action  | Default Keys | Description |
+|:--------|:------------:|:------------|
+Toggle linked wall offsets | `Ctrl`+`O` | Only has an effect if the map format is [[UDMF]] with [[ZDoom extensions|ZDoom-UDMF-Extensions]] enabled.<br>When linked wall offsets is turned off, changing offsets or scaling via the above shortcuts will only affect the hilighted/selected wall parts (eg. upper texture only)
+Auto-align textures on X | `Ctrl`+`A` | 
+Reset wall (offsets and scaling) | `R` | 
+Toggle lower unpegged | `L` | 
+Toggle upper unpegged | `U` | 
+
+## 3D Mode Flats
+| Action  | Default Keys | Description |
+|:--------|:------------:|:------------|
+Height up 8 | `Numpad +`<br>`MWheelUp` | 
+Height up 1 | `Shift`+`Numpad +`<br>`Shift`+`MWheelUp` | 
+Height down 8 | `Numpad -`<br>`MWheelDown` | 
+Height down 1 | `Shift`+`Numpad -`<br>`Shift`+`MWheelDown` | 
+
+## 3D Mode Things
+| Action  | Default Keys | Description |
+|:--------|:------------:|:------------|
+Remove | `Delete` | 
+Z up 8 | `Numpad 8` | 
+Z up 1 | `Shift`+`Numpad 8` | 
+Z down 8 | `Numpad 2` | 
+Z down 1 | `Shift`+`Numpad 2` | 
