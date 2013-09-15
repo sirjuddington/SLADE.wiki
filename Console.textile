@@ -27,6 +27,7 @@ h4. Archive
 These commands act on the currently open archive (ie. the currently selected archive tab)
 
 * [[cd|cd-Console-Command]]
+* [[ren|ren-Console-Command]]
 * [[replacespecials|replacespecials-Console-Command]]
 * [[replacetextures|replacetextures-Console-Command]]
 * [[replacethings|replacethings-Console-Command]]
@@ -37,7 +38,6 @@ These commands act on the currently selected entry
 
 * [[addimfheader|addimfheader-Console-Command]]
 * [[palconv|palconv-Console-Command]]
-* [[ren|ren-Console-Command]]
 * [[size|size-Console-Command]]
 * [[type|type-Console-Command]]
 
