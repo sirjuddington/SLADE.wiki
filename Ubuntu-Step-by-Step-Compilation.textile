@@ -5,7 +5,7 @@ h3. Step 1: Set up additional repositories for required libraries
 Firstly, before downloading the required libraries, we need to set up some additional repositories so that the right versions are downloaded. Currently this is so that we get SFML 2 instead of 1.6. Open a terminal window and type the following lines:
 
 bc. sudo apt-add-repository ppa:sonkun/sfml-stable
-apt-get update
+sudo apt-get update
 
 h3. Step 2: Download and install the required libraries and tools
 
