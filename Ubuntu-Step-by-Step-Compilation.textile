@@ -15,18 +15,22 @@ bc. sudo apt-get install subversion build-essential libgtk2.0-dev libglew1.6-dev
 
 If any of the above libraries can't be found, try running 'apt-cache search &lt;libname&gt;', as the library name may have changed or updated since this was written.
 
-h3. Step 3: Compile and install wxWidgets from SVN
+h3. Step 3: Compile and install wxWidgets from Git
 
 Now we have to compile and install wxWidgets, because as of now SLADE requires wxWidgets v2.9.2+, which currently isn't available in the debian/ubuntu package repositories.
 
-The first step is to get the latest wxWidgets sources from SVN. To do this, open a terminal window and cd to some directory, eg. 'libs'. Now enter the following line:
+The first step is to get the latest wxWidgets sources from GitHub. To do this, open a terminal window and cd to some directory, eg. 'libs'. Now enter the following line:
 
-bc. svn co http://svn.wxwidgets.org/svn/wx/wxWidgets/trunk wxWidgets
+bc. git clone https://github.com/wxWidgets/wxWidgets.git
 
-This should download the wxWidgets sources and put them in the 'wxWidgets' directory. Now enter the following commands to compile and install it:
+This should download the wxWidgets sources and put them in the 'wxWidgets' directory. Next we have to switch to the latest release tag (as the very latest sources from Git may have bugs):
 
 bc. cd wxWidgets
-mkdir buildgtk
+git checkout tags/WX_2_9_5
+
+Now that we have the latest release of wxWidgets 2.9 checked out, enter the following commands to compile and install it:
+
+bc. mkdir buildgtk
 cd buildgtk
 ../configure --with-opengl --with-gtk --enable-mediactrl
 make
