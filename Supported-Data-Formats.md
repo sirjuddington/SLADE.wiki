@@ -56,7 +56,7 @@ Fonts are at the moment treated as graphics composited from all their characters
 ### Textures
 A Doom texture is composited from several patches which are typically in the standard picture format.
 * [[TEXTUREx|http://www.doomwiki.org/wiki/TEXTURE1 and TEXTURE2]] lumps, including the [[alpha|http://www.doomwiki.org/wiki/alpha]] and [[Strife|http://www.doomwiki.org/wiki/Strife]] variants.
-* ZDoom [[BMF|http://zdoom.org/wiki/BMF]] definition lumps.
+* ZDoom [[TEXTURES|http://zdoom.org/wiki/TEXTURES]] definition lumps.
 
 ### Audio
 * [[MUS|http://www.doomwiki.org/wiki/MUS]]
