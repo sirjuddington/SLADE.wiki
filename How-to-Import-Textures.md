@@ -1,3 +1,6 @@
+> NOTE: This tutorial was written for SLADE v3.0.0  
+> The interface is slightly different on the current version of SLADE
+
 This is a simple [[tutorial|Tutorials]] that will teach a few basics about Doom [[lump|http://doomwiki.org/wiki/lump]] management.
 
 ### Introduction
