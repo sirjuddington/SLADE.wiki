@@ -1,4 +1,4 @@
-This is a simple [[tutorial]] that will teach a few basics about Doom [[lump|http://doomwiki.org/wiki/lump]] management.
+This is a simple [[tutorial|Tutorials]] that will teach a few basics about Doom [[lump|http://doomwiki.org/wiki/lump]] management.
 
 ### Introduction
 
