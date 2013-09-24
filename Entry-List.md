@@ -14,6 +14,13 @@ If the archive supports directories, the entry list will only show the contents 
 
 To navigate to a directory, double-click it. The 'Path' text above the entry list will change to show the path of the current directory (eg. "acs/doom/"), and if it is not the root directory, an 'up' button will become clickable at the top right of the entry list. Clicking the 'up' button will go up to the previous directory.
 
+## Entry Status Colouring
+Entries in the list will be shown with different text colours depending on their current status:
+
+* **<FONT COLOR="#009600">Green</FONT>** means the entry has been created since the archive was last saved.
+* **<FONT COLOR="#0050B4">Blue</FONT>** means the entry has been modified since the archive was last saved.
+* **<FONT COLOR="#B43200">Orange</FONT>** means the entry is locked. This is usually because it is currently in use somewhere else in the program, eg. `TEXTUREx` will be locked while the texture editor for that archive is open, or map entries will be locked when that map is currently open in the map editor.
+
 ## Filtering and Searching
 The entry list provides a variety of ways to filter and search the list to quickly get to an entry. As with most OS list controls, it is possible to type the first few letters of an entry name to quickly jump to it.
 
