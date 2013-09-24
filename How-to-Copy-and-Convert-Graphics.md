@@ -1,7 +1,7 @@
 > NOTE: This tutorial was written for SLADE v3.0.0  
 > The interface is slightly different on the current version of SLADE
 
-This is a simple [[tutorial]] that will illustrate several features of SLADE3 and give a general feel for its interface.
+This is a simple [[tutorial|Tutorials]] that will illustrate several features of SLADE3 and give a general feel for its interface.
 
 In this tutorial, the object is to extract sprites from [[Alpha|http://www.doomwiki.org/wiki/Alpha]] versions of [[Doom|http://www.doomwiki.org/wiki/Doom]] from their IWADs, and to convert them to a format that can be used by the final version of the game.
 
