@@ -32,7 +32,7 @@ Now that we have wxWidgets 3.0 checked out, enter the following commands to comp
 
 bc. mkdir buildgtk
 cd buildgtk
-../configure --with-opengl --with-gtk --enable-mediactrl
+../configure --with-opengl --with-gtk --enable-mediactrl --enable-webview
 make
 sudo make install
 sudo ldconfig
