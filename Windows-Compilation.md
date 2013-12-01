@@ -3,7 +3,7 @@
 Visual Studio solution files are provided for VS 2005 and 2012. If you are using any version in between these two it should be fine to use the 2005 solution.
 
 ### Required Libraries
-* [[wxWidgets|http://wxwidgets.org]] 2.9+ (NOT 2.8)
+* [[wxWidgets|http://wxwidgets.org]] 3.0+
 * [[SFML 2.0+|http://sfml-dev.org]]
 * [[FreeImage|http://freeimage.sourceforge.net]]
 * [[Fluidsynth|http://sourceforge.net/apps/trac/fluidsynth]]
