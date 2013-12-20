@@ -56,6 +56,7 @@ Create object | `Insert` |
 Delete object | `Delete` | 
 Copy object properties | `Ctrl`+`Shift`+`C` | 
 Paste object properties | `Ctrl`+`Shift`+`V` | 
+Begin object edit | `E` | See [[object edit]] for more info
 
 ## Lines Mode
 These shortcuts can only be used when in lines edit mode
@@ -118,6 +119,8 @@ Toggle information overlay | `I` |
 Quick Texture | `Ctrl`+`T` | Begins [[quick texture selection|Quick-Texture-Selector-(3D-Mode)]] mode
 
 ## 3D Mode Camera
+Camera movement speed is doubled if `Shift` is held down
+
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
 Camera forward | `W` | 
