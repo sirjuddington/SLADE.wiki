@@ -36,6 +36,6 @@ Next up, click on the 'New Map' button. This will bring up a dialog to select th
 
 Now we have created the empty map in the archive, it should show up in the list as '(D) MAP01', with a tick icon to the left. The '(D)' before the map name is the map format, where in this case D means doom format. The tick icon indicates that the map format is supported by the currently selected game and port above. Now either click OK or double-click the MAP01 item in the list, which will open up the map editor window with the newly created empty MAP01.
 
-For a more detailed overview of the map editor launcher dialog and it's features see ((here))
+For a more detailed overview of the map editor launcher dialog and its features see ((here))
 
 (link to next tutorial)
