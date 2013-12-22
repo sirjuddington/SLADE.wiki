@@ -22,6 +22,8 @@ Next up we have to create a new map in the archive. To do this, either select 'A
 
 This will bring up the map editor launcher dialog. We have to select a few things first:
 
+[[/Images/MapTut001/05.png|align=center]]
+
 #### Game selection
 
 The 'Game' dropdown is a list of supported games for the map editor. For this tutorial we want to select 'Doom 2'.
@@ -32,10 +34,16 @@ The 'Port' dropdown is a list of supported source ports for the map editor. Each
 
 #### Map Name and Format
 
-Next up, click on the 'New Map' button. This will bring up a dialog to select the map name and format. As we have selected 'Doom 2' and 'None' for the game and port, the map name will show as a dropdown and the only selectable map format will be doom. If an advanced port was selected that allows non-standard map names, the map name dropdown will also allow entry of anything for the map name. Have `MAP01` selected as the map name and click OK.
+Next up, click on the 'New Map' button. This will bring up a dialog to select the map name and format.
+
+[[/Images/MapTut001/06.png|align=center]]
+
+As we have selected 'Doom 2' and 'None' for the game and port, the map name will show as a dropdown and the only selectable map format will be doom. If an advanced port was selected that allows non-standard map names, the map name dropdown will also allow entry of anything for the map name. Have `MAP01` selected as the map name and click OK.
+
+[[/Images/MapTut001/07.png|align=center]]
 
 Now we have created the empty map in the archive, it should show up in the list as '(D) MAP01', with a tick icon to the left. The '(D)' before the map name is the map format, where in this case D means doom format. The tick icon indicates that the map format is supported by the currently selected game and port above. Now either click OK or double-click the MAP01 item in the list, which will open up the map editor window with the newly created empty MAP01.
 
-For a more detailed overview of the map editor launcher dialog and its features see ((here))
+[[/Images/MapTut001/08.png|align=center|width=800px]]
 
-(link to next tutorial)
+For a more detailed overview of the map editor launcher dialog and its features see [[here|Map Editor Launcher]]
