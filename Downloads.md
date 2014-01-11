@@ -1,8 +1,8 @@
 ## Latest Beta Release
 
-**[[SLADE v3.1.0 Beta 2|https://github.com/sirjuddington/SLADE/releases/tag/3.1.0_b2]]** _(27th November, 2013)_
+**[[SLADE v3.1.0 Beta 3|https://github.com/sirjuddington/SLADE/releases/tag/3.1.0_b3]]** _(12th January, 2014)_
 
-Note that SLADE v3.1.x **requires** the [[Microsoft Visual Studio 2012 Runtimes|http://www.microsoft.com/en-au/download/details.aspx?id=30679]] to run. Please download and install the 32-bit runtimes before trying to run this version, if you haven't installed them already.
+Note that SLADE v3.1.x **requires** the [[Microsoft Visual Studio 2012 Runtimes|http://www.microsoft.com/en-au/download/details.aspx?id=30679]] to run. Please download and install the **32-bit** runtimes before trying to run this version, if you haven't installed them already.
 
 ## Latest Official Release
 
