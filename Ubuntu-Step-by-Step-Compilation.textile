@@ -11,13 +11,13 @@ h3. Step 2: Download and install the required libraries and tools
 
 First things first, we'll need to install all the libraries and tools required by SLADE and wxWidgets. Open a terminal window and type the following line:
 
-bc. sudo apt-get install subversion build-essential libgtk2.0-dev libglew1.6-dev libfreeimage-dev libftgl-dev libfluidsynth-dev libsfml-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libgconf2-dev freeglut3-dev cmake libmodplug-dev git libwebkit-dev
+bc. sudo apt-get install build-essential libgtk2.0-dev libglew1.6-dev libfreeimage-dev libftgl-dev libfluidsynth-dev libsfml-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libgconf2-dev freeglut3-dev cmake libmodplug-dev git libwebkit-dev
 
 If any of the above libraries can't be found, try running 'apt-cache search &lt;libname&gt;', as the library name may have changed or updated since this was written.
 
 h3. Step 3: Compile and install wxWidgets from Git
 
-Now we have to compile and install wxWidgets, because as of now SLADE requires wxWidgets v2.9.5+, which currently isn't available in the debian/ubuntu package repositories.
+Now we have to compile and install wxWidgets, because as of now SLADE requires wxWidgets v3.0.0+, which currently isn't available in the debian/ubuntu package repositories.
 
 The first step is to get the latest wxWidgets sources from GitHub. To do this, open a terminal window and cd to some directory, eg. 'libs'. Now enter the following line:
 
