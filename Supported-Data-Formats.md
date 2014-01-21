@@ -59,23 +59,19 @@ A Doom texture is composited from several patches which are typically in the sta
 * ZDoom [[TEXTURES|http://zdoom.org/wiki/TEXTURES]] definition lumps.
 
 ### Audio
-* [[MUS|http://www.doomwiki.org/wiki/MUS]]
-* [[MIDI|http://en.wikipedia.org/wiki/MIDI]]
-* HMI (no playback)
-* HMP (no playback)
-* XMI (no playback)
-* IT
-* XM
-* S3M
-* MOD
+* [[MIDI|http://en.wikipedia.org/wiki/MIDI]] and variants: [[MUS|http://www.doomwiki.org/wiki/MUS]], [[HMI|http://www.vgmpf.com/Wiki/index.php?title=HMI]], [[HMP|http://www.vgmpf.com/Wiki/index.php?title=HMP]], [[XMI|http://www.vgmpf.com/Wiki/index.php?title=XMI]]
+* [[IT|http://www.vgmpf.com/Wiki/index.php?title=IT]]
+* [[XM|http://www.vgmpf.com/Wiki/index.php?title=XM]]
+* [[S3M|http://www.vgmpf.com/Wiki/index.php?title=S3M]]
+* [[MOD|http://www.vgmpf.com/Wiki/index.php?title=MOD]]
 * DMX PCM ([[Doom's native sound format|http://www.doomwiki.org/wiki/sound]])
 * DMX [[PC speaker sound effects|http://www.doomwiki.org/wiki/PC speaker sound effects]] (no playback)
-* WAV
-* OGG Vorbis
-* FLAC
-* VOC (Creative Voice File) format 0 and 4
+* [[WAV|http://www.vgmpf.com/Wiki/index.php?title=WAV]]
+* [[OGG|http://www.vgmpf.com/Wiki/index.php?title=OGG]] (Ogg Vorbis)
+* [[FLAC|http://www.vgmpf.com/Wiki/index.php?title=FLAC]]
+* [[VOC|http://www.vgmpf.com/Wiki/index.php?title=VOC]] (Creative Voice File) format 0 and 4
 * [[Blood|http://en.wikipedia.org/wiki/Blood_(video_game)]] sound effects (.sfx + .raw)
-* SNES SPC (no playback)
+* [[SNES SPC|http://www.vgmpf.com/Wiki/index.php?title=SPC]] (no playback)
 
 ### Models
 At the moment, model support is limited to identifying the formats.
