@@ -49,7 +49,7 @@ h3. Textures
 
 h3. Audio
 
-* Playback of [[MUS|http://www.doomwiki.org/wiki/MUS]] and [[MIDI|http://en.wikipedia.org/wiki/MIDI]] files.
+* Playback of [[MUS|http://www.doomwiki.org/wiki/MUS]], [[MIDI|http://en.wikipedia.org/wiki/MIDI]], [[XMI|http://zdoom.org/wiki/XMI]], [[HMI|http://zdoom.org/wiki/HMI]], and [[HMP|http://zdoom.org/wiki/HMP]] files.
 * Playback of many [[audio file formats|http://en.wikipedia.org/wiki/audio_file_formats]].
 
 h3. Text
