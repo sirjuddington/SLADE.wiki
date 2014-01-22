@@ -1,4 +1,4 @@
-SLADE3 provides the following features for the [[supported data formats]]. This list is not complete, but should give a general idea of what SLADE can do.
+SLADE3 provides the following features for the [[supported data formats]]. This list is not complete, but should give a general idea of what SLADE can do. Also, there are more [[planned features]] on the way.
 
 h3. General
 
