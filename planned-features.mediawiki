@@ -15,14 +15,14 @@ Here is a (tentative) list of planned [[features]] for future versions of SLADE.
 
 ===Low Priority===
 *Font editor
-*Palette+Colormap editor
+*Palette+Colormap editor (partly done)
 *ANSI text screen editor
 *Model viewer
 
 ==Map Editor==
 ===High Priority===
 *All the editing features from previous versions of SLADE
-*UDMF map format support
+*UDMF map format support (mostly done)
 ===Low Priority===
 *GZDoom/Legacy 3d floors preview in 3d mode
 *Conversion between different map formats
