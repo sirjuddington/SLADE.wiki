@@ -41,10 +41,10 @@ h4. Entry
 These commands act on the currently selected entry or entries
 
 * [[addimfheader|addimfheader-Console-Command]]
+* [[fixpngcrc|fixpngcrc-Console-Command]]
 * [[palconv|palconv-Console-Command]]
 * [[size|size-Console-Command]]
 * [[type|type-Console-Command]]
-* [[fixpngcrc|fixpngcrc-Console-Command]]
 
 h4. Graphics
 
