@@ -65,7 +65,7 @@ A Doom texture is composited from several patches which are typically in the sta
 * [[S3M|http://www.vgmpf.com/Wiki/index.php?title=S3M]]
 * [[MOD|http://www.vgmpf.com/Wiki/index.php?title=MOD]]
 * DMX PCM ([[Doom's native sound format|http://www.doomwiki.org/wiki/sound]])
-* DMX [[PC speaker sound effects|http://www.doomwiki.org/wiki/PC speaker sound effects]] (no playback)
+* DMX [[PC speaker sound effects|http://www.doomwiki.org/wiki/PC speaker sound effects]]
 * [[WAV|http://www.vgmpf.com/Wiki/index.php?title=WAV]]
 * [[OGG|http://www.vgmpf.com/Wiki/index.php?title=OGG]] (Ogg Vorbis)
 * [[FLAC|http://www.vgmpf.com/Wiki/index.php?title=FLAC]]
