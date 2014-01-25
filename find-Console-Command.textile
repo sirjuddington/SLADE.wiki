@@ -4,6 +4,6 @@ h4. Arguments
 
 h4. Description
 
-Finds all entries matching @name@ contained in the current archive's current directory. It is possible for @name@ to contain wildcards (? and *).
+Finds all entries matching @name@ contained in the current archive's current directory and its subfolders, listing the full path for each. It is possible for @name@ to contain wildcards (? and *).
 
 "&larr; Back to Console Commands":Console#console-commands
