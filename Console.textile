@@ -38,12 +38,13 @@ These commands act on the currently open archive (ie. the currently selected arc
 
 h4. Entry
 
-These commands act on the currently selected entry
+These commands act on the currently selected entry or entries
 
 * [[addimfheader|addimfheader-Console-Command]]
 * [[palconv|palconv-Console-Command]]
 * [[size|size-Console-Command]]
 * [[type|type-Console-Command]]
+* [[fixpngcrc|fixpngcrc-Console-Command]]
 
 h4. Graphics
 
@@ -53,7 +54,6 @@ These commands act on the currently selected gfx entry
 * [[imgconv|imgconv-Console-Command]]
 * [[mirror|mirror-Console-Command]]
 * [[rotate|rotate-Console-Command]]
-* [[fixpngcrc|fixpngcrc-Console-Command]]
 
 h4. Build Engine tools
 
