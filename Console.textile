@@ -16,8 +16,11 @@ Below is a list of valid console commands, with descriptions of the commands and
 
 h4. General
 
+* [[cmdhelp|cmdhelp-Console-Command]]
 * [[cmdlist|cmdlist-Console-Command]]
+* [[cvarlist|cvarlist-Console-Command]]
 * [[echo|echo-Console-Command]]
+* [[list_archives|list_archives-Console-Command]]
 * [[open|open-Console-Command]]
 * [[run|run-Console-Command]]
 * [[splash|splash-Console-Command]]
@@ -27,6 +30,7 @@ h4. Archive
 These commands act on the currently open archive (ie. the currently selected archive tab)
 
 * [[cd|cd-Console-Command]]
+* [[find|find-Console-Command]]
 * [[ren|ren-Console-Command]]
 * [[replacespecials|replacespecials-Console-Command]]
 * [[replacetextures|replacetextures-Console-Command]]
@@ -49,6 +53,7 @@ These commands act on the currently selected gfx entry
 * [[imgconv|imgconv-Console-Command]]
 * [[mirror|mirror-Console-Command]]
 * [[rotate|rotate-Console-Command]]
+* [[fixpngcrc|fixpngcrc-Console-Command]]
 
 h4. Build Engine tools
 
@@ -62,4 +67,9 @@ h4. Map Editor
 
 These commands act on the currently open map
 
+* [[m_check|m_check-Console-Command]]
 * [[m_show_item|m_show_item-Console-Command]]
+
+h4. Scripting
+* [[lua_exec|lua_exec-Console-Command]]
+* [[lua_execfile|lua_execfile-Console-Command]]
