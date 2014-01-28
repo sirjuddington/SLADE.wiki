@@ -1,6 +1,8 @@
 ## Development Builds
 **[[Unofficial Builds on DRD Team|http://devbuilds.drdteam.org/slade/]]** _(regularly updated)_
 
+Note that SLADE development builds **require** the [[Microsoft Visual Studio 2005 Runtimes|https://www.microsoft.com/en-us/download/details.aspx?id=3387]] to run.
+
 ## Latest Beta Release
 
 **[[SLADE v3.1.0 Beta 3|https://github.com/sirjuddington/SLADE/releases/tag/3.1.0_b3]]** _(12th January, 2014)_
