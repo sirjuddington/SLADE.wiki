@@ -7,7 +7,7 @@ Note that SLADE development builds **require** the [[Microsoft Visual Studio 200
 
 **[[SLADE v3.1.0 Beta 4|https://github.com/sirjuddington/SLADE/releases/tag/3.1.0_b4]]** _(25th February, 2014)_
 
-Note that SLADE v3.1.x **requires** the [[Microsoft Visual Studio 2012 Runtimes|http://www.microsoft.com/en-au/download/details.aspx?id=30679]] to run. Please download and install the **32-bit** runtimes before trying to run this version, if you haven't installed them already.
+Note that SLADE v3.1.x **requires** the [[Microsoft Visual Studio 2013 Runtimes|http://www.microsoft.com/en-ca/download/details.aspx?id=40784]] to run. Please download and install the **x86** runtimes before trying to run this version, if you haven't installed them already.
 
 ## Latest Official Release
 
