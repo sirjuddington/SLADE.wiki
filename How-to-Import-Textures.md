@@ -15,7 +15,7 @@ Pictured: an awesome map.
 
 ### Pre-formated texture pack
 
-We have our map, now to add a texture pack. In this tutorial, we'll get [[Nick Baker's 5th episode set|http://www.realm667.com/index.php?option=com_content&task=view&id=616&pop=1&page=0&Itemid=152]. It's already in the Doom format so it's simpler. Download it and open it with SLADE.
+We have our map, now to add a texture pack. In this tutorial, we'll get [[Nick Baker's 5th episode set|http://www.realm667.com/index.php?option=com_content&task=view&id=616&pop=1&page=0&Itemid=152]]. It's already in the Doom format so it's simpler. Download it and open it with SLADE.
 
 [[/Images/Tut002/ImportTextures02.png|align=center]]
 
