@@ -1,4 +1,4 @@
-[[/Images/logo.png|align=center]]
+<p align="center">[[/Images/logo.png]]</p>
 
 ### Basic Topics
 [[Installation]] - Information about downloading and installing SLADE  
