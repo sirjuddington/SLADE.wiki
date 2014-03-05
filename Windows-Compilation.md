@@ -6,7 +6,7 @@ Visual Studio solution files are provided for VS 2005 and 2012. If you are using
 * [[wxWidgets|http://wxwidgets.org]] 3.0+
 * [[SFML 2.0+|http://sfml-dev.org]]
 * [[FreeImage|http://freeimage.sourceforge.net]]
-* [[Fluidsynth|http://sourceforge.net/apps/trac/fluidsynth]] (Precompiled fluidsynth 1.1.3 lib available [[here|http://slade.mancubus.net/files/fluidsynth-1.1.3-win32.zip]])
+* [[Fluidsynth|http://sourceforge.net/apps/trac/fluidsynth]] (Precompiled fluidsynth 1.1.3 lib available [[here|http://slade.mancubus.net/files/libs/fluidsynth-1.1.3-win32.zip]])
 
 To compile wxWidgets in Windows, you must open the wxWidgets solution file for the version of Visual Studio you have, select the Release build, and build the solution.
 
