@@ -2,7 +2,7 @@ h2. Downloading SLADE
 
 SLADE can be downloaded from the [[official site|http://slade.mancubus.net]] (official builds) or from the [[DRD Team|http://svn.drdteam.org/slade/]] SVN site (development builds).
 
-Note that the current official release (3.0.2) requires the [[Microsoft VS 2010 Redistributable|http://www.microsoft.com/en-us/download/details.aspx?id=5555]] package to be installed, otherwise you will get a missing DLL error upon starting SLADE.
+Note that the current official release (3.0.2) requires the [[Microsoft VS 2010 Redistributable|http://www.microsoft.com/en-us/download/details.aspx?id=5555]] package to be installed, otherwise you will get a missing DLL error upon starting SLADE. The latest beta (3.1.0 beta 4) requires [[the 2013 runtime|http://www.microsoft.com/en-ca/download/details.aspx?id=40784]] instead.
 
 h2. Installing SLADE
 
