@@ -1,4 +1,4 @@
-[[/Images/entry_list.png|float|frame|alt=The default entry list (DOOM2.WAD)]]The entry list allows you to view and scroll through all the entries in the archive as a list. It also can navigate directory structures for archive formats that support it.
+<img align="left" src="https://github.com/sirjuddington/SLADE/wiki/Images/entry_list.png" hspace="5" vspace="5">The entry list allows you to view and scroll through all the entries in the archive as a list. It also can navigate directory structures for archive formats that support it.
 
 ### Entry List Columns
 By default the entry list shows three columns. These can be toggled by right-clicking the column headers and checking/unchecking the column names.
@@ -24,7 +24,7 @@ Entries in the list will be shown with different text colours depending on their
 ## Filtering and Searching
 The entry list provides a variety of ways to filter and search the list to quickly get to an entry. As with most OS list controls, it is possible to type the first few letters of an entry name to quickly jump to it.
 
-[[/Images/entry_list_filter_type.png|float|frame|alt=Filtering the list by category (DOOM2.WAD)|align=right]]
+<img align="right" src="https://github.com/sirjuddington/SLADE/wiki/Images/entry_list_filter_type.png" hspace="5" vspace="5">
 ### Category Filtering
 Each entry type comes under a certain category, (eg. Graphics, Text, etc). The entry list can be set to only show entries of a cetrain type by selecting the desired category next to the 'Show' dropdown. The result of selecting 'Graphics' as the category is shown to the right.
 
@@ -44,7 +44,7 @@ The entry list can also be filtered by name. This can be useful for quickly show
 
 By typing text into the 'Filter' text box, the entry list will only show entries with names matching the typed filter. For example, if you type 'MAP' into the filter text box, the only entries that show up will be those beginning with MAP (MAP01, MAP02, etc.)
 
-[[/Images/entry_list_filter_name.png|float|frame|alt=Filtering the list by name (DOOM2.WAD)]]<br>
+<img align="left" src="https://github.com/sirjuddington/SLADE/wiki/Images/entry_list_filter_name.png" hspace="5" vspace="5"><br>
 Wildcards can also be used when filtering by name. A ? Indicates a single letter wildcard, and a * indicates a general wildcard. The filter always acts as if there is a * at the end of the text entered. So for the above 'MAP' example, it filters as if 'MAP*' was entered.
 
 To the left is an example of using the ? wildcard. In this case, the entry list is showing any entry that has any letter, then POS, then any letter, then '0'. In DOOM2.WAD, this lists all the sprites for the shotgunner and chaingunner death sequences.
