@@ -20,7 +20,7 @@ Create a folder somewhere on your hard drive to contain all the libraries and SL
 
 Download the latest wxWidgets (Windows 7z) release from [[here|http://wxwidgets.org/downloads]] (currently 3.0.0). Extract the 7z to the libs folder, eg. `c:\Dev\Libs\wxWidgets-3.0.0`
 
-Next, open the wxWidgets folder and open the file `build\msw\wx_vc10.sln` within. It should open in VS2013, click OK to upgrade the solution.
+Next, open the wxWidgets folder and open the file `build\msw\wx_vc10.sln` within. It should open in VS2013, click OK to upgrade the solution. _Be sure to compile it with VS2013 if you use VS2013 to compile SLADE 3, as it can cause issues if your compiling IDE is consistent._
 
 On the toolbar there should be a dropdown menu with 'Debug' selected - change this to 'Release' instead, then select 'Build &rarr; Build Solution' from the menu.
 
