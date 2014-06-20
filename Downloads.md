@@ -6,12 +6,14 @@ Note that SLADE development builds **require** the [[Microsoft Visual Studio 200
 ## Latest Official Release
 
 **[[SLADE v3.1.0|https://github.com/sirjuddington/SLADE/releases/tag/3.1.0]]** _(20th June, 2014)_
+* **[[Windows (Installer)|http://slade.mancubus.net/files/Setup_SLADE_310.exe]]**
+* **[[Windows (7z)|http://slade.mancubus.net/files/slade_310.zip]]** (See note below)
 
 Note that SLADE v3.1.x **requires** the [[Microsoft Visual Studio 2013 Runtimes|http://www.microsoft.com/en-ca/download/details.aspx?id=40784]] to run. Please download and install the **x86** runtimes before trying to run this version, if you haven't installed them already.
 
 ## Older Releases
 
-Here are old releases that are no longer supported (but as of now have some features not currently implemented in the latest official version - most significantly, map editing support)
+Here are old releases that are no longer supported
 
 **SLADE v2.0 Beta 1** _(7th June, 2007)_
 * **[[Windows (Zip)|http://slade.mancubus.net/files/slade_200b1.zip]]**
