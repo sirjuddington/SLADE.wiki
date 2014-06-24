@@ -1,1 +1,1 @@
-[[Home]] | [[Downloads]] | [[Tutorials]] | [[SLADE Homepage|http://slade.mancubus.net]]
+[[Home]] | [[Downloads]] | [[Tutorials]] | [[Wiki Index]] | [[SLADE Homepage|http://slade.mancubus.net]]
