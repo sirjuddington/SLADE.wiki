@@ -46,10 +46,10 @@ This page contains a general index of all pages on the wiki, organised by catego
 # Documentation
 
 1. [[Tutorials]]
-  1. General
+  1. **General**
     1. [[How to Copy and Convert Graphics]]
     1. [[How to Import Textures]]
-  1. Map Editor
+  1. **Map Editor**
     1. [[Part 1: Creating a Map]]
 
 # Advanced Topics
