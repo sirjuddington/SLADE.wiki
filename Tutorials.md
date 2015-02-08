@@ -3,6 +3,7 @@ This section contains tutorials explaining how to accomplish various tasks using
 ## General
 * [[How to Copy and Convert Graphics]] [*](tutorials#note)
 * [[How to Import Textures]] [*](tutorials#note)
+* [[How to Create Map Images]]
 
 ## Map Editor
 * [[Part 1: Creating a Map]]
