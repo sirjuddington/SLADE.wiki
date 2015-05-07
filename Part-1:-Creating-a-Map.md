@@ -2,20 +2,18 @@ This is the first of a series of tutorials written to introduce the basics of th
 
 ### 1. Select a Base Resource
 
-<p align="Center">
-[[/Images/MapTut001/01.png|align=center|width=800px]]
-</p>
+<p align="center"><img src=http://i.imgur.com/6SRhNEh.png width="800"></p>
 
-First up, we need to select a Base Resource to use for the map we are about to create. As we will be creating a map for Doom 2, we will want to select 'doom2.wad' as the base resource, either by selecting it from the dropdown, or adding doom2.wad to the list if it is not there already (see [[Base Resource]] for more info).
+First up, we need to select a Base Resource to use for the map we are about to create. As we will be creating a map for Doom 2, we will want to select 'doom2.wad' as the base resource, either by selecting it from the dropdown, or adding doom2.wad to the list if it is not there already (see [Base Resource](https://github.com/sirjuddington/SLADE/wiki/Base-Resource) for more info).
 
 ### 2. Create an Archive
 
 Now we will need to create an archive (wad) to contain the map. It is possible to create a map without performing this step first (File -> New Map), but for the purposes of this tutorial we will be doing it this way, so as to show how to create new maps in existing archives also. As we have not opened anything yet, the start page should be showing. Click on the 'Create Wad Archive' link, and a new tab will open for the new, unsaved wad archive.
 
 <p align="center">
-[[/Images/MapTut001/02.png|align=center|width=800px]]
+<img src="http://i.imgur.com/wwfUaOu.png" width="800">
 
-[[/Images/MapTut001/03.png|align=center|width=800px]]
+<img src="http://i.imgur.com/gg7kbwH.png" width="800">
 </p>
 
 ### 3. Create the Map
@@ -23,13 +21,13 @@ Now we will need to create an archive (wad) to contain the map. It is possible t
 Next up we have to create a new map in the archive. To do this, either select 'Archive -> Map Editor' in the menu, or click the (M) icon on the toolbar.
 
 <p align="center">
-[[/Images/MapTut001/04.png|align=center|width=800px]]
+<img src="http://i.imgur.com/DLb2Xyo.png" width="800">
 </p>
 
 This will bring up the map editor launcher dialog. We have to select a few things first:
 
 <p align="center">
-[[/Images/MapTut001/05.png|align=center]]
+<img src="http://i.imgur.com/SdYbryh.png" width="800">
 </p>
 
 #### Game selection
@@ -45,19 +43,19 @@ The 'Port' dropdown is a list of supported source ports for the map editor. Each
 Next up, click on the 'New Map' button. This will bring up a dialog to select the map name and format.
 
 <p align="center">
-[[/Images/MapTut001/06.png|align=center]]
+<img src="http://i.imgur.com/B1YUcgA.png">
 </p>
 
 As we have selected 'Doom 2' and 'None' for the game and port, the map name will show as a dropdown and the only selectable map format will be doom. If an advanced port was selected that allows non-standard map names, the map name dropdown will also allow entry of anything for the map name. Have `MAP01` selected as the map name and click OK.
 
 <p align="center">
-[[/Images/MapTut001/07.png|align=center]]
+<img src="http://i.imgur.com/P5avvPO.png" width="800">
 </p>
 
 Now we have created the empty map in the archive, it should show up in the list as '(D) MAP01', with a tick icon to the left. The '(D)' before the map name is the map format, where in this case D means doom format. The tick icon indicates that the map format is supported by the currently selected game and port above. Now either click OK or double-click the MAP01 item in the list, which will open up the map editor window with the newly created empty MAP01.
 
 <p align="center">
-[[/Images/MapTut001/08.png|align=center|width=800px]]
+<img src="http://i.imgur.com/xrmmJj3.png" width="800">
 </p>
 
-For a more detailed overview of the map editor launcher dialog and its features see [[here|Map Editor Launcher]]
+For a more detailed overview of the map editor launcher dialog and its features see [here](https://github.com/sirjuddington/SLADE/wiki/Map-Editor-Launcher)
