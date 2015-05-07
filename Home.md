@@ -1,14 +1,14 @@
-<p align="center">[[/Images/logo.png]]</p>
+<p align="center"><img src="http://slade.mancubus.net/images/title.png"></p>
 
 ### Basic Topics
-[[Installation]] - Information about downloading and installing SLADE  
-[[Downloads]] - SLADE download links  
-[[Features]] - A basic overview of the various features SLADE has  
-[[Terminology]] - Terminology used in SLADE
+[Installation](https://github.com/sirjuddington/SLADE/wiki/Installation) - Information about downloading and installing SLADE  
+[Downloads](https://github.com/sirjuddington/SLADE/wiki/Downloads) - SLADE download links  
+[Features](https://github.com/sirjuddington/SLADE/wiki/Features) - A basic overview of the various features SLADE has  
+[Terminology](https://github.com/sirjuddington/SLADE/wiki/Terminology) - Terminology used in SLADE
 
 ### Documentation
-[[Tutorials]] - Tutorials on how to do stuff with SLADE
+[Tutorials](https://github.com/sirjuddington/SLADE/wiki/Tutorials) - Tutorials on how to do stuff with SLADE
 
 ### Advanced Topics
-[[Key Bindings]] - A list of all the shortcut keys available in the various parts of SLADE  
-[[Compiling SLADE|Compiling-SLADE]] - Instructions on how to compile SLADE on various operating systems
+[Key Bindings](https://github.com/sirjuddington/SLADE/wiki/Key-Bindings) - A list of all the shortcut keys available in the various parts of SLADE  
+[Compiling SLADE](https://github.com/sirjuddington/SLADE/wiki/Compiling-SLADE) - Instructions on how to compile SLADE on various operating systems
