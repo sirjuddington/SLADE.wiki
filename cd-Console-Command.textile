@@ -1,9 +1,0 @@
-h4. Arguments
-
-# @directory@: string
-
-h4. Description
-
-Opens the specified @directory@ in the archive, relative to the current directory. Similarly to DOS/UNIX, @cd ..@ will navigate to the parent directory.
-
-"&larr; Back to Console Commands":Console#console-commands
