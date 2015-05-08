@@ -2,7 +2,7 @@
 
 ### Basic Topics
 [Installation](https://github.com/sirjuddington/SLADE/wiki/Installation) - Information about downloading and installing SLADE  
-<githubonly>[Downloads](https://github.com/sirjuddington/SLADE/wiki/Downloads) - SLADE download links</githubonly>  
+[Downloads](https://github.com/sirjuddington/SLADE/wiki/Downloads) - SLADE download links  
 [Features](https://github.com/sirjuddington/SLADE/wiki/Features) - A basic overview of the various features SLADE has  
 [Terminology](https://github.com/sirjuddington/SLADE/wiki/Terminology) - Terminology used in SLADE
 
