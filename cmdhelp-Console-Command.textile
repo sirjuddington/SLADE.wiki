@@ -1,9 +1,0 @@
-h4. Arguments
-
-# @ccmd@: string
-
-h4. Description
-
-Opens in your default browser the documentation page for the @ccmd@ console command.
-
-"&larr; Back to Console Commands":Console#console-commands
