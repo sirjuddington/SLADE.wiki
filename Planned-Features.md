@@ -2,7 +2,7 @@ Here is a (tentative) list of planned [features](https://github.com/sirjuddingto
 
 ## General
 
-### Low Priority
+#### Low Priority
 
 * "Project" system which allows easier management of large projects with many resources. Rather than dealing with archives/entries, a project will be made up of 'resources' (imported or otherwise), which can be compiled into an archive for release.
 * Ability to perform archive editing operations via the console
@@ -11,12 +11,12 @@ Here is a (tentative) list of planned [features](https://github.com/sirjuddingto
 
 ## Main (Resource) Editor
 
-### High Priority
+#### High Priority
 * Generic data viewer/editor (for data entries like THINGS/TEXTUREx/DEMO* etc.)
 * Archive merging
 * Archive conversion
 
-### Low Priority
+#### Low Priority
 * Font editor
 * Palette+Colormap editor (partly done)
 * ANSI text screen editor
@@ -24,12 +24,12 @@ Here is a (tentative) list of planned [features](https://github.com/sirjuddingto
 
 ## Map Editor
 
-### High Priority
+#### High Priority
 
 * All the editing features from previous versions of SLADE
 * UDMF map format support (mostly done)
 
-### Low Priority
+#### Low Priority
 
 * GZDoom/Legacy 3d floors preview in 3d mode
 * Conversion between different map formats
@@ -39,12 +39,12 @@ Here is a (tentative) list of planned [features](https://github.com/sirjuddingto
 
 Here is a loose guide to what is planned for future versions of SLADE. It probably won't be followed closely past 3.1.
 
-### 3.1.0
+#### 3.1.0
 
 * The map editor, including all features from previous versions of SLADE, in addition to:
   * UDMF map support
 
-### 3.1.1
+#### 3.1.1
 
 * Resource editor:
   * Generic data viewer/editor
@@ -52,7 +52,7 @@ Here is a loose guide to what is planned for future versions of SLADE. It probab
   * Archive conversion
   * Map preview
 
-### 3.2.0
+#### 3.2.0
 
 * Project system
 
