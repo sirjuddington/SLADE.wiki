@@ -1,9 +1,0 @@
-h4. Arguments
-
-# @path@: string
-
-h4. Description
-
-Opens an archive if it exists at @path@. If the archive is already open SLADE will switch to its tab.
-
-"&larr; Back to Console Commands":Console#console-commands
