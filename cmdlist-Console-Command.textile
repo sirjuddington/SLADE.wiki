@@ -1,9 +1,0 @@
-h4. Arguments
-
-None
-
-h4. Description
-
-Shows a list of all available console commands, and the minimum number of arguments each requires.
-
-"&larr; Back to Console Commands":Console#console-commands
