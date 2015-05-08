@@ -1,9 +1,0 @@
-h4. Arguments
-
-# @angle@: number
-
-h4. Description
-
-Rotates the currently selected image. @angle@ can be either *90*, *180* or *270*.
-
-"&larr; Back to Console Commands":Console#console-commands
