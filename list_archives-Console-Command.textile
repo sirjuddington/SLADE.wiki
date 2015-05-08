@@ -1,9 +1,0 @@
-h4. Arguments
-
-None
-
-h4. Description
-
-Shows a list of all currently open archives.
-
-"&larr; Back to Console Commands":Console#console-commands
