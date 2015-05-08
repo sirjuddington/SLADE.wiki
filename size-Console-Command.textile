@@ -1,9 +1,0 @@
-h4. Arguments
-
-None
-
-h4. Description
-
-Displays the exact size (in bytes) of the currently selected entry.
-
-"&larr; Back to Console Commands":Console#console-commands
