@@ -1,9 +1,0 @@
-h4. Arguments
-
-# @axis@: string
-
-h4. Description
-
-Mirrors the currently selected image. @axis@ can be either horizontal (*x*, *h*, *horz* or *horizontal*) or vertical (*y*, *v*, *vert* or *vertical*).
-
-"&larr; Back to Console Commands":Console#console-commands
