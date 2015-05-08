@@ -6,7 +6,7 @@ The map editor launcher dialog is used to set up the game configuration and reso
 
 The dialog will show up before opening a map in the map editor, and will look different depending on how it is opened. Clicking on the map editor button on the toolbar will open it as above, double clicking a map header in an archive will show it without the map list or preview.
 
-### Game and Port
+## Game and Port
 
 The Game and Port dropdowns allow selection of the game configuration for the map editor. The game configuration determines what map formats are available, what thing types, action specials and sector types are available, what advanced port features can be used, etc.
 
@@ -20,13 +20,13 @@ The game selection dropdown determines what game the map will be for - eg. if yo
 
 The port selection dropdown adds advanced port features to the selected 'base' game configuration. Depending on the game selected, some ports may not be selectable (eg. the port 'Boom' does not support Hexen). The port selection will also determine what map formats are available when creating a map, and whether custom map names are allowed.
 
-### Maps List
+## Maps List
 
 The 'Maps' section shows a list of maps available in the current archive. Each map in the list will have a tick or cross icon next to it. A cross indicates that the map is in a format not currently supported by the selected game and port.
 
 The 'New Map' button will bring up a dialog to create a new, empty map. This dialog contains controls to select a map format (determined by the selected game and port), and enter or select a map name. After a new map is created, it will appear in the map list. Double-clicking a map in the list will open it in the map editor.
 
-### Resources
+## Resources
 
 The 'Resources' section allows for selection of the resources the map editor should use. Make sure to select a [base resource](https://github.com/sirjuddington/SLADE/wiki/Base-Resource) archive that matches the selected game configuration.
 
