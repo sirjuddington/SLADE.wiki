@@ -27,11 +27,11 @@ Well, that was fun, but let's get to work. First, let's say we're just intereste
 
 <p align=center><img src=https://github.com/sirjuddington/SLADE/wiki/Images/Tut001/Slade4Dummies05.png /></p>
 
-But we have a little problem. All the entries are in red because this is an IWAD, so they are locked. No matter. We'll just create a new archive. Let's say a WAD. You can click on the [[/Images/Icons/t_newarchive.png]] icon on the toolbar, or go by File &rarr; New &rarr; Wad Archive, or use the `Ctrl`+`Shift`+`W` shortcut. It doesn't matter, the result will be the same.
+But we have a little problem. All the entries are in red because this is an IWAD, so they are locked. No matter. We'll just create a new archive. Let's say a WAD. You can click on the <img src=https://github.com/sirjuddington/SLADE/wiki/Images/Icons/t_newarchive.png class="inline" /> icon on the toolbar, or go by File &rarr; New &rarr; Wad Archive, or use the `Ctrl`+`Shift`+`W` shortcut. It doesn't matter, the result will be the same.
 
 <p align=center><img src=https://github.com/sirjuddington/SLADE/wiki/Images/Tut001/Slade4Dummies06.png /></p>
 
-Welcome to UNSAVED.WAD, population 0. It's time to populate this a bit. We shouldn't forget the essentials of Doom modding: sprites will go in a sprite namespace through the use of `S_START` and `S_END` markers. Click the <img src=https://github.com/sirjuddington/SLADE/wiki/Images/Icons/t_newentry.png /> icon on the toolbar, or go through Archive &rarr; New &rarr; Entry and you can create a new entry. Call it `S_START`.
+Welcome to UNSAVED.WAD, population 0. It's time to populate this a bit. We shouldn't forget the essentials of Doom modding: sprites will go in a sprite namespace through the use of `S_START` and `S_END` markers. Click the <img src=https://github.com/sirjuddington/SLADE/wiki/Images/Icons/t_newentry.png class="inline" /> icon on the toolbar, or go through Archive &rarr; New &rarr; Entry and you can create a new entry. Call it `S_START`.
 
 <p align=center><img src=https://github.com/sirjuddington/SLADE/wiki/Images/Tut001/Slade4Dummies07.png /></p>
 
