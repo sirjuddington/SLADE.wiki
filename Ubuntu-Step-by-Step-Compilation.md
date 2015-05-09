@@ -37,7 +37,7 @@ Now that we have wxWidgets 3.0 checked out, enter the following commands to comp
     sudo make install
     sudo ldconfig
 
-_* To make compilation faster if you have a multi-core CPU, you can replace the 'make' line with 'make -j #' where # is the number of CPU cores your system has._
+> To make compilation faster if you have a multi-core CPU, you can replace the 'make' line with 'make -j #' where # is the number of CPU cores your system has.
 
 Hopefully everything goes right here. This has been tested on a fresh install of Ubuntu 13.04, but may not work on earlier or later versions (should, though).
 
@@ -53,6 +53,6 @@ This should download the SLADE sources and put them in the 'slade' directory. No
     cmake ..
     make
 
-_* As with compiling wxWidgets, the 'make' line can also be changed here to take advantage of multi-core compilation._
+> As with compiling wxWidgets, the 'make' line can also be changed here to take advantage of multi-core compilation.
 
 And that should be it, you should now be able to run SLADE by entering './slade' in the terminal window (from the SLADE directory).
