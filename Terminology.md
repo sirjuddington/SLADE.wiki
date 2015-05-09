@@ -6,7 +6,7 @@ An Entry is simply a named chunk of data. In a Doom WAD file, each entry is trad
 #### Archive
 An Archive is any kind of collection of entries brought together in a single file. WAD, ZIP, PAK and PK3 files are all examples of Archives.
 
-#### [[Base Resource Archive|Base Resource]]
+#### [Base Resource Archive](https://github.com/sirjuddington/SLADE/wiki/Base Resource)
 The Base Resource Archive in SLADE is where it gets any data that is missing from the archive being edited. For example, Doom format graphics do not contain any kind of colour information. This colour information needs to come from a palette (`PLAYPAL` in Doom). When viewing these graphics (and 'Existing/Global' is selected in the palette dropdown), SLADE will try to find a palette in the current archive, and if it doesn't exist there, it will look in the currently loaded Base Resource Archive.
 
 Most of the time, you will want the Base Resource Archive to be the IWAD for the current game you are editing for - eg. doom2.wad if you are working on a Doom 2 project.
