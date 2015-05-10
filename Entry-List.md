@@ -45,8 +45,8 @@ The entry list can also be filtered by name. This can be useful for quickly show
 By typing text into the 'Filter' text box, the entry list will only show entries with names matching the typed filter. For example, if you type 'MAP' into the filter text box, the only entries that show up will be those beginning with MAP (MAP01, MAP02, etc.)
 
 <img align="left" src="https://github.com/sirjuddington/SLADE/wiki/Images/entry_list_filter_name.png" hspace="5" vspace="5"><br>
-Wildcards can also be used when filtering by name. A ? Indicates a single letter wildcard, and a * indicates a general wildcard. The filter always acts as if there is a * at the end of the text entered. So for the above 'MAP' example, it filters as if 'MAP*' was entered.
+Wildcards can also be used when filtering by name. A ? Indicates a single letter wildcard, and a &#42; indicates a general wildcard. The filter always acts as if there is a &#42; at the end of the text entered. So for the above 'MAP' example, it filters as if 'MAP*' was entered.
 
 To the left is an example of using the ? wildcard. In this case, the entry list is showing any entry that has any letter, then POS, then any letter, then '0'. In DOOM2.WAD, this lists all the sprites for the shotgunner and chaingunner death sequences.
 
-Using a * wildcard indicates that any number of characters can be where the * is, rather than just 1 character with ?. An example use of this would be to show only entries with a particular extension, eg. '*.txt' would only show entries with names ending in '.txt'.
+Using a &#42; wildcard indicates that any number of characters can be where the &#42; is, rather than just 1 character with ?. An example use of this would be to show only entries with a particular extension, eg. '*.txt' would only show entries with names ending in '.txt'.
