@@ -7,7 +7,7 @@ The first column is the **Name** column. This column can't be hidden. It shows t
 
 The second column is the **Size** column. This shows the size of the entry, in the appropriate size unit (b/kb/mb). It can also be configured to always show a raw byte size, rather than abbreviating to larger units.
 
-The third column is the **Type** column. This shows the type of the entry, as detected by SLADE. If the type could not be identified, this will show up as 'Unknown' and the entry will not be able to be edited (except as text). The entry's type determines what editor will be used to open the entry on the [[Entry Panel]], if the entry type is one that can be viewed/edited.
+The third column is the **Type** column. This shows the type of the entry, as detected by SLADE. If the type could not be identified, this will show up as 'Unknown' and the entry will not be able to be edited (except as text). The entry's type determines what editor will be used to open the entry on the [Entry Panel](https://github.com/sirjuddington/SLADE/wiki/Entry-Panel), if the entry type is one that can be viewed/edited.
 
 ### Navigating Directories
 If the archive supports directories, the entry list will only show the contents of the current directory (by default this is the root directory). Directories will always show at the top of the entry list, in alphabetical order. The Size column for a directory will show the number of entries within that directory.
