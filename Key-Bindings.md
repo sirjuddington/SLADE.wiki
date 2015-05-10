@@ -12,7 +12,7 @@ Select All | `Ctrl`+`A` | -
 
 
 ## Entry List
-These shortcuts can be used while the [[entry list]] is focused.
+These shortcuts can be used while the [entry list](https://github.com/sirjuddington/SLADE/wiki/Entry-List) is focused.
 
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
@@ -27,7 +27,7 @@ Export Entry | `Ctrl`+`E` | -
 Up one directory | `Backspace` | -
 
 ## Text Editor
-These shortcuts can be used in the [[text editor]]
+These shortcuts can be used in the [text editor](https://github.com/sirjuddington/SLADE/wiki/Text-Editor)
 
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
@@ -38,7 +38,7 @@ Find next | `F3` | -
 Jump to | `Ctrl`+`J` | -
 
 ## Texture Editor
-These shortcuts can be used in the [[texture editor]]
+These shortcuts can be used in the [texture editor](https://github.com/sirjuddington/SLADE/wiki/Texture-Editor)
 
 | Action  | Default Keys | Description |
 |:--------|:------------:|:------------|
