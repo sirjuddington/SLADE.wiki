@@ -6,7 +6,7 @@ SLADE features a console which serves two main purposes:
 
 The console can be toggled by Ctrl-2 or through the View menu. It can be free-floating or docked in the main window.
 
-Warning: console commands are for users who know what they are doing. If used incorrectly or on the wrong entries, some of them can destroy the content of the entry or otherwise provoke bugs.
+> Warning: console commands are for users who know what they are doing. If used incorrectly or on the wrong entries, some of them can destroy the content of the entry or otherwise provoke bugs.
 
 Many console commands apply to the entry or entries currently selected in the entry list panel. Some apply only to one selected entry (notably, all those that modify an image, which will only work if said image is being displayed in the entry panel). Others are more general.
 
