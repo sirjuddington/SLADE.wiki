@@ -2,7 +2,7 @@ Want to contribute to the SLADE wiki? Great! It's open to anyone with a GitHub u
 
 As this wiki is available via the SLADE website and from within SLADE itself, there are a few formatting limitations that need to be considered when writing up a page for the wiki, as the [parser](http://http://parsedown.org/) used to convert the pages for use on the website has some limitations.
 
-#### Edit Mode
+## Page Format
 
 All pages must be in **Markdown** format, as that is (currently) the only format supported by the SLADE website wiki parser. Pages in any other format will come up with a 'Not Found' error.
 
@@ -26,7 +26,7 @@ Images must be formatted as standard HTML IMG tags:
 
 To center an image, use paragraph tags like so:
 
-    <P ALIGN="center"><img ... /></P>
+    <P ALIGN="center"><IMG SRC=... /></P>
 
 Images must be uploaded to an external host. [Imgur](http://imgur.com) is recommended, and you can sign up there for free.
 
@@ -40,4 +40,4 @@ This section details various style guidelines for SLADE Wiki pages. These do not
 
 #### Headings
 
-If possible, try to stick to using only two heading styles in a page: h2 (`##`, has horizontal rule) or h3 (`###`, no horizontal rule) for major headings and h4 (`####`) for subheadings.
+If possible, try to stick to using only two heading styles in a page: `##` (has horizontal rule) or `###` (no horizontal rule) for major headings and `####` for subheadings.
