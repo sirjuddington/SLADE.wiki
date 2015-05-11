@@ -12,4 +12,4 @@
 ### Advanced Topics
 [Key Bindings](https://github.com/sirjuddington/SLADE/wiki/Key-Bindings) - A list of all the shortcut keys available in the various parts of SLADE  
 [Compiling SLADE](https://github.com/sirjuddington/SLADE/wiki/Compiling-SLADE) - Instructions on how to compile SLADE on various operating systems  
-[Wiki Contribution Rules and Guidelines](https://github.com/sirjuddington/SLADE/wiki/Wiki-Contribution-Rules-and-Guidelines) - If you want to contribute to the SLADE Wiki, please read this page first
+[Wiki Contribution Guidelines](https://github.com/sirjuddington/SLADE/wiki/Wiki-Contribution-Rules-and-Guidelines) - If you want to contribute to the SLADE Wiki, please read this page first
