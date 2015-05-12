@@ -4,7 +4,7 @@ This page lists all the available keyboard shortcuts in SLADE, their default bin
 
 ## General
 | Action  | Default Keys | Description |
-|:--------|:------------:|:------------|
+|:--------|:-------------|:------------|
 Copy | `Ctrl`+`C` | -
 Cut | `Ctrl`+`X` | -
 Paste | `Ctrl`+`V` | -
@@ -15,7 +15,7 @@ Select All | `Ctrl`+`A` | -
 These shortcuts can be used while the [entry list](https://github.com/sirjuddington/SLADE/wiki/Entry-List) is focused.
 
 | Action  | Default Keys | Description |
-|:--------|:------------:|:------------|
+|:--------|:-------------|:------------|
 New Entry | `Ctrl`+`N` | -
 Delete Entry | `Delete` | -
 Move Entry up | `Ctrl`+`U` | -
@@ -30,7 +30,7 @@ Up one directory | `Backspace` | -
 These shortcuts can be used in the [text editor](https://github.com/sirjuddington/SLADE/wiki/Text-Editor)
 
 | Action  | Default Keys | Description |
-|:--------|:------------:|:------------|
+|:--------|:-------------|:------------|
 Open Autocompletion list | `Ctrl`+`Space` | -
 Open CallTip | `Ctrl`+`Shift`+`Space` | -
 Find/Replace | `Ctrl`+`F` | -
@@ -41,7 +41,7 @@ Jump to | `Ctrl`+`J` | -
 These shortcuts can be used in the [texture editor](https://github.com/sirjuddington/SLADE/wiki/Texture-Editor)
 
 | Action  | Default Keys | Description |
-|:--------|:------------:|:------------|
+|:--------|:-------------|:------------|
 Move Patch left | `Ctrl`+`Left` | -
 Move Patch left 8 | `Left` | -
 Move Patch up | `Ctrl`+`Up` | -
