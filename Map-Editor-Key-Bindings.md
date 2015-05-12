@@ -47,7 +47,7 @@ Increment grid level | `[` | -
 Decrement grid level | `]` | -
 Vertices mode | `V` | -
 Lines mode | `L` | -
-Sectors mode | `S` | If already in a sector edit mode, cycles to the next [[sector edit mode]] (Normal &rarr; Floors &rarr; Ceilings)
+Sectors mode | `S` | If already in a sector edit mode, cycles to the next [sector edit mode](https://github.com/sirjuddington/SLADE/wiki/Map-Editor-Key-Bindings/Sector-Edit-Mode) (Normal &rarr; Floors &rarr; Ceilings)
 Things mode | `T` | -
 Cycle flat type | `Ctrl`+`F` | -
 Split nearest line | `Ctrl`+`Shift`+`S` | -
