@@ -1,5 +1,7 @@
 ## Downloading SLADE
 
+The following instructions refer to installing SLADE on modern Windows operating systems. For other systems such as Linux or Mac OS X, you will have to compile SLADE, see [this page](https://github.com/sirjuddington/SLADE/wiki/Compiling-SLADE) for instructions on doing so.
+
 SLADE can be downloaded from the [official site](http://slade.mancubus.net) (official builds) or from the [DRD Team](http://svn.drdteam.org/slade) SVN site (development builds).
 
 Be sure to read the notes on the download page, as SLADE requires Microsoft Visual Studio runtimes to be installed. From 3.1.0 onwards, the installer will automatically download these if required.
