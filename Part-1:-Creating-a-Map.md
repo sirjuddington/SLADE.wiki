@@ -50,15 +50,15 @@ As we have selected 'Doom 2' and 'None' for the game and port, the map name will
 
 > If an advanced port is selected that allows non-standard map names, the map name dropdown will also allow you to enter any text for the map name.
 
+## Opening the Map
+
 <p align="center">
 <img src="http://i.imgur.com/P5avvPO.png" width="800">
 </p>
 
-## Opening the Map
-
 Now we have created the empty map in the archive, it should show up in the list as '(D) MAP01', with a <img src=https://github.com/sirjuddington/SLADE/wiki/Images/Icons/i_tick.png class="inline" /> icon to the left. The '(D)' before the map name is the map format, where in this case D means doom format. The tick icon indicates that the map format is supported by the currently selected game and port above. Now either click **OK** or double-click the **MAP01** item in the list, which will open up the map editor window with the newly created, empty MAP01.
 
-> For a more detailed overview of the map editor launcher dialog and its features see [here](https://github.com/sirjuddington/SLADE/wiki/Map-Editor-Launcher)
+> For a more detailed overview of the map editor launcher dialog and its features, see [Map Editor Launcher](https://github.com/sirjuddington/SLADE/wiki/Map-Editor-Launcher)
 
 <p align="center">
 <img src="http://i.imgur.com/xrmmJj3.png" width="800">
