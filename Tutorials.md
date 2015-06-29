@@ -10,6 +10,8 @@ In this tutorial, the object is to import textures from a texture pack into a .W
 [How to Create Map Images](https://github.com/sirjuddington/SLADE/wiki/How-to-Create-Map-Images)  
 A tutorial detailing all the options for SLADE's **Save Map Image** feature.
 
+> Tutorials marked with a * were written for an older version of SLADE than the latest. Some instructions may have to be performed differently on the current version.
+
 ## Map Editor
 
 #### Intro to SLADE Map Editing ####
@@ -17,8 +19,3 @@ A tutorial detailing all the options for SLADE's **Save Map Image** feature.
 A series of tutorials walking through the creation of a simple map in SLADE from start to finish, highlighting many useful editing features along the way.
 * [Part 1: Creating a Map](https://github.com/sirjuddington/SLADE/wiki/Part-1%3A-Creating-a-Map)
 * [Part 2: Basic Building](https://github.com/sirjuddington/SLADE/wiki/Part-2:-Basic-Building)
-
----
-
-> **Note**  
-> Tutorials marked with a * were written for an older version of SLADE than the latest. Some instructions may have to be performed differently on the current version.
