@@ -60,11 +60,11 @@ Now that our map has enough in it to work, we can test it in-game. To do this, w
 
 <p align="center"><img src="http://i.imgur.com/wfqQv44.png" /></p>
 
-Here we can set up a game executable to run, and any parameters we need to run the map. For this tutorial I'm going to select [[Chocolate Doom|http://www.chocolate-doom.org/]] as the game executable, however you can select whatever port you want.
+Here we can set up a game executable to run, and any parameters we need to run the map. For this tutorial I'm going to select [Chocolate Doom](http://www.chocolate-doom.org) as the game executable, however you can select whatever port you want.
 
 Once you have selected a port in the **Game Executable** dropdown, you will also need to browse for the actual executable on disk, by clicking the (folder) icon right of the **Path** text box. Browse to the executable for the port you selected previously and select it.
 
-We shouldn't need to set up anything else in this dialog to run the map, however you can find more information about the other features on the [[Run Dialog|https://github.com/sirjuddington/SLADE/wiki/Run-Dialog]] documentation page.
+We shouldn't need to set up anything else in this dialog to run the map, however you can find more information about the other features on the [Run Dialog](https://github.com/sirjuddington/SLADE/wiki/Run-Dialog) documentation page.
 
 Finally, click **Run** to launch the game with our map loaded.
 
