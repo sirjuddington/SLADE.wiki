@@ -16,8 +16,8 @@ A tutorial detailing all the options for SLADE's **Save Map Image** feature.
 
 ## Map Editor
 
-#### Intro to SLADE Map Editing tutorial series ####
+#### Intro to SLADE Map Editing ####
 
-A series of tutorials walking through the creation of a simple map in SLADE from start to finish, detailing many useful editing features along the way.
+A series of tutorials walking through the creation of a simple map in SLADE from start to finish, highlighting many useful editing features along the way.
 * [Part 1: Creating a Map](https://github.com/sirjuddington/SLADE/wiki/Part-1%3A-Creating-a-Map)
 * [Part 2: Basic Building Tools](https://github.com/sirjuddington/SLADE/wiki/Part-2:-Basic-Building)
