@@ -1,4 +1,4 @@
-Want to contribute to the SLADE wiki? Great! It's open to anyone with a GitHub user account, so feel free to add new documentation or tutorials, and/or update any existing pages if needed.
+Want to contribute to the SLADE wiki? Great! It's open to anyone with a (free) GitHub user account, so feel free to add new documentation or tutorials, and/or update any existing pages if needed.
 
 As this wiki is available via the SLADE website and from within SLADE itself, there are a few formatting limitations that need to be considered when writing up a page for the wiki, as the [parser](http://http://parsedown.org/) used to convert the pages for use on the website has some limitations.
 
