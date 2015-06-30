@@ -34,3 +34,9 @@ The main area of the window contains a list of tabs, each containing an open arc
 > (Picture and description goes here)
 
 * [Map Editor Launcher](https://github.com/sirjuddington/SLADE/wiki/Map-Editor-Launcher)
+
+## Dialogs
+
+* [Run Dialog](https://github.com/sirjuddington/SLADE/wiki/Run-Dialog)
+* [Preferences Dialog](https://github.com/sirjuddington/SLADE/wiki/Preferences-Dialog)
+* [Gfx Conversion Dialog](https://github.com/sirjuddington/SLADE/wiki/Gfx-Conversion-Dialog)
