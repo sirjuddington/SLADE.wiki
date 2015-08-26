@@ -12,7 +12,7 @@ Note that embedded archives are supported, with no hard limit on nesting recursi
 * [Shadowcaster](http://www.doomwiki.org/wiki/Shadowcaster) DAT files/CyClones HD/CD files
 * Shadowcaster LIB files
 * [Amulets & Armor](http://www.doomwiki.org/wiki/Amulets%20&%20Armor) RES files (read only, MDAT.RES not supported as it is not in the same format)
-* Descent HOG files
+* [Descent](https://en.wikipedia.org/wiki/Descent_%28video_game%29) HOG files
 * [Terminal Velocity](https://en.wikipedia.org/wiki/Terminal_Velocity_%28video_game%29), [Fury3](https://en.wikipedia.org/wiki/Fury3), & [Hellbender](https://en.wikipedia.org/wiki/Hellbender_%28video_game%29) POD files
 
 ### Maps
