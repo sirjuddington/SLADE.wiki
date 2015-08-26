@@ -13,7 +13,7 @@ Note that embedded archives are supported, with no hard limit on nesting recursi
 * Shadowcaster LIB files
 * [Amulets & Armor](http://www.doomwiki.org/wiki/Amulets%20&%20Armor) RES files (read only, MDAT.RES not supported as it is not in the same format)
 * Descent HOG files
-* [Terminal Velocity], [Fury3], & [Hellbender] POD files
+* [Terminal Velocity](https://en.wikipedia.org/wiki/Terminal_Velocity_%28video_game%29), [Fury3], & [Hellbender] POD files
 
 ### Maps
 * Doom format
