@@ -1,7 +1,7 @@
 SLADE has many different features, allowing for a simple yet comprehensive editing experience:
 
 **Basic archive/resource editing**  
-All the basic resource management features you'd expect: Create/Open/Save archives, import/export, ordering, rename, etc.
+All the basic resource management features you'd expect: Create/Open/Save archives, import/export, ordering, conversion and more.
 
 **Simple tabbed interface**  
 Open multiple archives at once and switch between them easily via tabs. This enables simple copy/paste from one archive to another, among many other benefits.
@@ -25,3 +25,6 @@ All supported graphic formats can be converted to PNG/DoomGfx/DoomFlat and more,
 
 **Texture editing**  
 Edit doom composite textures (TEXTUREx) with the easy-to-use SLADE3 texture editor.
+
+**Much more**  
+For a more detailed list of features SLADE has to offer, take a look at the [Features page](https://github.com/sirjuddington/SLADE/wiki/Features) on the SLADE Wiki.
