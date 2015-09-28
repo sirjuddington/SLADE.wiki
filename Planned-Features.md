@@ -37,24 +37,7 @@ Here is a (tentative) list of planned [features](https://github.com/sirjuddingto
 
 ## Roadmap
 
-Here is a loose guide to what is planned for future versions of SLADE. It probably won't be followed closely past 3.1.
-
-#### 3.1.0
-
-* The map editor, including all features from previous versions of SLADE, in addition to:
-  * UDMF map support
-
-#### 3.1.1
-
-* Resource editor:
-  * Generic data viewer/editor
-  * Archive merging
-  * Archive conversion
-  * Map preview
-
-#### 3.2.0
-
-* Project system
+A basic roadmap of features planned for upcoming versions of SLADE can be found [here](https://github.com/sirjuddington/SLADE/wiki/Roadmap)
 
 ## External links
 
