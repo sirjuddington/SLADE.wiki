@@ -16,6 +16,7 @@ Features are (generally) listed from highest priority to lowest for each future 
 * Archive merging
 * Archive conversion
 * [Edit entries using external programs](https://github.com/sirjuddington/SLADE/issues/2)
+* [Interface for cropping gfx](https://github.com/sirjuddington/SLADE/issues/170)
 
 **Map Editor:**  
 * [3d floors preview in 3d mode](https://github.com/sirjuddington/SLADE/issues/205)
