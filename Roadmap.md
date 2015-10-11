@@ -27,10 +27,12 @@ Features are (generally) listed from highest priority to lowest for each future 
 
 **Resource Editor:**
 * Basic pixel editing tools for gfx entries
+* 3d model viewer
 
 **Map Editor:**
 * Dynamic lighting preview in 3d mode
 * Portals preview in 3d mode
+* 3d models preview in 3d mode
 * Map format conversion
 
 ### 3.2.0
