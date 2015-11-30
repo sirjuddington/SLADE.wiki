@@ -10,6 +10,8 @@ Features are (generally) listed from highest priority to lowest for each future 
 **Map Editor:**  
 * [Slopes preview in 3d mode](https://github.com/sirjuddington/SLADE/issues/171)
 
+[All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.1.1)
+
 ### 3.1.2
 
 **Resource Editor:**  
@@ -23,6 +25,8 @@ Features are (generally) listed from highest priority to lowest for each future 
 * Find & Replace for things/specials/textures
 * Skybox preview in 3d mode
 
+[All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.1.2)
+
 ### 3.1.3
 
 **Resource Editor:**
@@ -35,10 +39,14 @@ Features are (generally) listed from highest priority to lowest for each future 
 * 3d models preview in 3d mode
 * Map format conversion
 
+[All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.1.3)
+
 ### 3.2.0
 
 **General:**  
 * Project system
+
+[All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.2.0)
 
 ## Previously Released
 
@@ -46,3 +54,5 @@ Features are (generally) listed from highest priority to lowest for each future 
 
 * The map editor, including all features from previous versions of SLADE, in addition to:
   * UDMF map support
+
+[All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.1.0)
