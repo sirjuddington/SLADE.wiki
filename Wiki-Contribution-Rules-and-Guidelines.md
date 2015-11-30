@@ -14,7 +14,9 @@ Links to external pages or other wiki pages must be in standard Markdown format:
 
     [Link Text](http://link-url)
 
-Links to other pages on the wiki should use the full URL for the page: `https://github.com/sirjuddington/SLADE/wiki/Page-Name`
+Links to other pages on the wiki should use the full URL for the page:
+
+    https://github.com/sirjuddington/SLADE/wiki/Page-Name
 
 If you don't need custom link text, simply writing the link in plain text will work fine, eg. http://slade.mancubus.net
 
