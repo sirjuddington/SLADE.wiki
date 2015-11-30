@@ -30,7 +30,7 @@ Features are (generally) listed from highest priority to lowest for each future 
 ### 3.1.3
 
 **Resource Editor:**
-* Basic pixel editing tools for gfx entries
+* [Basic pixel editing tools for gfx entries](https://github.com/sirjuddington/SLADE/issues/350)
 * 3d model viewer
 
 **Map Editor:**
