@@ -1,16 +1,27 @@
+## Official Releases
+
+The best place to find the latest releases is the [Downloads Page](http://slade.mancubus.net/index.php?page=downloads) on the SLADE website, as this wiki page may not always be kept fully up to date.
+
+Alternatively, all releases will also be available for download from the [Releases](https://github.com/sirjuddington/SLADE/releases) page at GitHub.
+
+### Latest Beta Release
+
+**[SLADE v3.1.1 beta 1](https://github.com/sirjuddington/SLADE/releases/tag/3.1.1_b1)** _(28th September, 2015)_
+* **[Windows (7z)](http://slade.mancubus.net/files/slade_3110_b1.7z)** (See note below)
+* **[Mac OSX (dmg)](http://slade.mancubus.net/files/SLADE-3.1.1_b1.dmg)** (Requires OSX 10.6 or newer)
+
+### Latest Official Release
+**[SLADE v3.1.0.5](https://github.com/sirjuddington/SLADE/releases/tag/3.1.0.5)** _(18th September, 2015)_
+* **[Windows (Installer)](http://slade.mancubus.net/files/Setup_SLADE_3105.exe)**
+* **[Windows (7z)](http://slade.mancubus.net/files/slade_3105.zip)** (See note below)
+* **[Mac OSX (dmg)](http://slade.mancubus.net/files/SLADE-3.1.0.5.dmg)** (Requires OSX 10.6 or newer)
+
+Note that SLADE v3.1.x **requires** the [Microsoft Visual Studio 2013 Runtimes](http://www.microsoft.com/en-ca/download/details.aspx?id=40784) to run. Please download and install the **x86** runtimes before trying to run this version, if you haven't installed them already.
+
 ## Development Builds
 **[Unofficial Builds on DRD Team](http://devbuilds.drdteam.org/slade/)** _(regularly updated)_
 
 Note that SLADE development builds **require** the [Microsoft Visual Studio 2005 Runtimes](https://www.microsoft.com/en-us/download/details.aspx?id=3387) to run.
-
-## Latest Official Release
-
-**[SLADE v3.1.0.2](https://github.com/sirjuddington/SLADE/releases/tag/3.1.0.2)** _(16th May, 2015)_
-* **[Windows (Installer)](http://slade.mancubus.net/files/Setup_SLADE_3102.exe)**
-* **[Windows (7z)](http://slade.mancubus.net/files/slade_3102.zip)** (See note below)
-* **[Mac OSX (dmg)](https://github.com/alexey-lysiuk/SLADE/releases/download/3.1.0.1/Slade-3.1.0.1.dmg)** (Requires OSX 10.6 or newer) **Version 3.1.0.1**, not yet updated to 3.1.0.2
-
-Note that SLADE v3.1.x **requires** the [Microsoft Visual Studio 2013 Runtimes](http://www.microsoft.com/en-ca/download/details.aspx?id=40784) to run. Please download and install the **x86** runtimes before trying to run this version, if you haven't installed them already.
 
 ## Older Releases
 
