@@ -12,4 +12,4 @@ The **Recent Files** section shows a list of recently-opened archives. The list 
 
 ### Bookmarks Tab
 
-The **Bookmarks** tab lets you manage your [[bookmark]]s. Double-click on an entry to jump to it. Right-click on an entry to open a context menu in which you can choose to either go to the entry or remove it from the bookmark list.
+The **Bookmarks** tab lets you manage your [bookmark](https://github.com/sirjuddington/SLADE/wiki/Bookmark)s. Double-click on an entry to jump to it. Right-click on an entry to open a context menu in which you can choose to either go to the entry or remove it from the bookmark list.
