@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/sirjuddington/SLADE/wiki/Images/archive_manager.png" hspace="5" vspace="5">The **Archive Manager** helps you handle archives. It is toggled with Ctrl-1 or through the "View" menu. It can be in a free-floating window or docked to the main window.
+<img align="right" src="https://github.com/sirjuddington/SLADE/wiki/Images/archive_manager.png" hspace="5" vspace="5">The **Archive Manager** helps you handle archives. It is toggled with Ctrl-1 or through the "View" menu. It can be in a free-floating window or docked to the main window.
 
 The archive manager offers two tabs for its three main functions:
 
