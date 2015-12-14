@@ -6,7 +6,7 @@ First things first, we'll need to install all the libraries and tools required b
 
     sudo apt-get install build-essential libgtk2.0-dev libglew1.6-dev libfreeimage-dev libftgl-dev libfluidsynth-dev libsfml-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libgconf2-dev freeglut3-dev cmake libmodplug-dev git libwebkit-dev libwxgtk3.0-dev libwxgtk-media3.0-dev
 
-If any of the above libraries can't be found, try running 'apt-cache search &lt;libname&gt;', as the library name may have changed or updated since this was written.
+If any of the above libraries can't be found, try running `apt-cache search &lt;libname&gt;`, as the library name may have changed or updated since this was written.
 
 ### Step 2: Download SLADE sources from the GitHub repository
 
@@ -14,7 +14,7 @@ The next step is to download the SLADE sources from GitHub. First up, open Termi
 
     git clone https://github.com/sirjuddington/SLADE.git slade
 
-This should download the SLADE sources and put them in the 'slade' directory.
+This should download the SLADE sources and put them in the `slade` directory.
 
 #### Optional Step - Switch to the development branch
 
@@ -34,4 +34,4 @@ Finally, enter the following commands to compile SLADE (using CMake):
 
 > To speed up compilation if you have a multi-core processor, add `-j X` after `make` where X is the number of cores your CPU has
 
-And that should be it, you should now be able to run SLADE by entering './slade' in the terminal window (from the SLADE directory).
+And that should be it, you should now be able to run SLADE by entering `./slade` in the terminal window (from the SLADE directory).
