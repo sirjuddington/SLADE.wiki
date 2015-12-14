@@ -6,7 +6,7 @@ First things first, we'll need to install all the libraries and tools required b
 
     sudo apt-get install build-essential libgtk2.0-dev libglew1.6-dev libfreeimage-dev libftgl-dev libfluidsynth-dev libsfml-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libgconf2-dev freeglut3-dev cmake libmodplug-dev git libwebkit-dev libwxgtk3.0-dev libwxgtk-media3.0-dev
 
-If any of the above libraries can't be found, try running `apt-cache search &lt;libname&gt;`, as the library name may have changed or updated since this was written.
+If any of the above libraries can't be found, try running `apt-cache search <libname>`, as the library name may have changed or updated since this was written.
 
 ### Step 2: Download SLADE sources from the GitHub repository
 
