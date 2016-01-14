@@ -55,6 +55,16 @@ These commands act on the currently selected gfx entry
 * [mirror](https://github.com/sirjuddington/SLADE/wiki/mirror-Console-Command)
 * [rotate](https://github.com/sirjuddington/SLADE/wiki/rotate-Console-Command)
 
+#### Console tools
+
+These commands perform various operations to recover data from console ports of Doom
+
+* [palconv64](https://github.com/sirjuddington/SLADE/wiki/palconv64-Console-Command)
+* [palconvpsx](https://github.com/sirjuddington/SLADE/wiki/palconvpsx-Console-Command)
+* [vertex32x](https://github.com/sirjuddington/SLADE/wiki/vertex32x-Console-Command)
+* [vertexpsx](https://github.com/sirjuddington/SLADE/wiki/vertexpsx-Console-Command)
+* [lightspsxtopalette](https://github.com/sirjuddington/SLADE/wiki/lightspsxtopalette-Console-Command)
+
 #### Build Engine tools
 
 These commands perform various operations on Build engine data
