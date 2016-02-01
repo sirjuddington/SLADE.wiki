@@ -6,9 +6,9 @@ Alternatively, all releases will also be available for download from the [Releas
 
 ### Latest Beta Release
 
-**[SLADE v3.1.1 beta 1](https://github.com/sirjuddington/SLADE/releases/tag/3.1.1_b1)** _(28th September, 2015)_
-* **[Windows (7z)](http://slade.mancubus.net/files/slade_3110_b1.7z)** (See note below)
-* **[Mac OSX (dmg)](http://slade.mancubus.net/files/SLADE-3.1.1_b1.dmg)** (Requires OSX 10.6 or newer)
+**[SLADE v3.1.1 beta 3](https://github.com/sirjuddington/SLADE/releases/tag/3.1.1_b3)** _(1st February, 2016)_
+* **[Windows (7z)](http://slade.mancubus.net/files/slade_3110_b3.7z)** (See note below)
+* **[Mac OSX (dmg)](http://slade.mancubus.net/files/SLADE-3.1.1_b3.dmg)** (Requires OSX 10.6 or newer)
 
 ### Latest Official Release
 **[SLADE v3.1.0.5](https://github.com/sirjuddington/SLADE/releases/tag/3.1.0.5)** _(18th September, 2015)_
