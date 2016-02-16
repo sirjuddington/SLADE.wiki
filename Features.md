@@ -19,9 +19,13 @@ SLADE3 provides the following features for the [supported data formats](https://
 
 ### Maps
 
-* Map preview
-
-(Full-fledged map editing is planned for v3.1)
+* Map Preview in the resource editor
+* A fully featured map editor, including the following major features:
+  * Doom, Hexen and UDMF map format support
+  * Easy to use line and shape drawing, including automatic sector generation
+  * 3d editing mode with support for various advanced source port features
+  * 'Object Edit' function to freely rotate, move and scale map architecture
+  * For a more detailed list of features, see [Map Editor](https://github.com/sirjuddington/SLADE/wiki/Map-Editor)
 
 ### Graphics
 
