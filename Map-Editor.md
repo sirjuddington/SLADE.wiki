@@ -24,10 +24,7 @@ The SLADE map editor has a variety of features, including support for a range of
 * **3d editing mode**
   * No need to build nodes
   * Allows unlimited view distance *(not recommended on old hardware and/or very complex maps)*
-  * A reasonably accurate preview of what the map will look like in-game
-    * Correct Doom aspect ratio
-    * Simulated depth fading
-    * Shaded orthogonal walls
+  * A reasonably accurate preview of what the map will look like in-game with correct Doom aspect ratio, simulated depth fading and shaded orthogonal walls
   * Walls, flats and things can be selected and deselected, allows editing multiple at once
   * Shift+click to 'flood-select' similar adjacent walls or flats
 * **Support for advanced port features**
