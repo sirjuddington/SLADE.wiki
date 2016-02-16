@@ -19,3 +19,11 @@ A tutorial detailing all the options for SLADE's **Save Map Image** feature.
 A series of tutorials walking through the creation of a simple map in SLADE from start to finish, highlighting many useful editing features along the way.
 * [Part 1: Creating a Map](https://github.com/sirjuddington/SLADE/wiki/Part-1%3A-Creating-a-Map)
 * [Part 2: Basic Building](https://github.com/sirjuddington/SLADE/wiki/Part-2:-Basic-Building)
+
+#### You should make a Doom level ####
+
+A series of articles on creating a UDMF map with some advanced features using SLADE, written by Eevee.
+
+* [Part 1: The Basics](http://eev.ee/blog/2015/12/19/you-should-make-a-doom-level-part-1/)
+* [Part 2: Design](http://eev.ee/blog/2015/12/30/you-should-make-a-doom-level-part-2/)
+* [Part 3: Cheating](http://eev.ee/blog/2015/12/31/you-should-make-a-doom-level-part-3/)
