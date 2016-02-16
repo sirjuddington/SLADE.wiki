@@ -1,5 +1,7 @@
 ### Features
 
+The SLADE map editor has a variety of features, including support for a range of formats and port-specific features, and many tools to help speed up and simplify map editing.
+
 * Support for Doom, Hexen and UDMF format maps
 * 'Split' game configuration system - just select a game and a port, no long list of 'ZDoom + Doom 2', 'ZDoom + Doom 1' etc. configs
 * Syncs up with the resource editor - changed a texture? it'll update in the map editor
