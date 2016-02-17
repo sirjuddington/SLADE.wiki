@@ -37,12 +37,13 @@ The Graphics Entry Panel provides multiple ways to display and edit offsets for 
 
 The offset view type can be selected in the dropdown next to the 'Offsets' text boxes on the bottom toolbar. There are three different offset view types that can be displayed in the Graphics Entry Panel:
 
-| Type  | Description |
-|:--------:|:-----------------|
-**Graphic** | <img src=http://i.imgur.com/bQf3n1K.png align=right height=150 />This view will ignore any offsets on the graphic and simply display it in the top left corner of the graphic area.
-**Sprite** | <img src=http://i.imgur.com/dtN8RES.png align=right height=150 />This view will display a crosshair centered on 0,0 at the center of the graphic area, and display the graphic at it's offset from the origin.
-**HUD** | <img src=http://i.imgur.com/Bc374TM.png align=right height=150 />This view is for any HUD related graphic (eg. weapon sprites), and will show the 'screen' boundary with the graphic at it's offset from the top-left of the 'screen'. It will also display some guide lines for the middle of the 'screen', the top of the status bar and weapon 'bob' extents. Optionally it can also display extra guidelines for widescreen.
-**Auto** | In addition to the three types above, 'Auto' can be selected. This will attempt to automatically detect which of the above three view types best suit the current graphic | 
+| Graphic | Sprite | HUD |
+|:------------|:----------|:-------|
+<img src=http://i.imgur.com/bQf3n1K.png /> | <img src=http://i.imgur.com/dtN8RES.png /> | <img src=http://i.imgur.com/Bc374TM.png />
+This view will ignore any offsets on the graphic and simply display it in the top left corner of the graphic area. | This view will display a crosshair centered on 0,0 at the center of the graphic area, and display the graphic at it's offset from the origin. | This view is for any HUD related graphic (eg. weapon sprites), and will show the 'screen' boundary with the graphic at it's offset from the top-left of the 'screen'. It will also display some guide lines for the middle of the 'screen', the top of the status bar and weapon 'bob' extents. Optionally it can also display extra guidelines for widescreen.
+
+**Auto**  
+In addition to the three types above, 'Auto' can be selected. This will attempt to automatically detect which of the above three view types best suit the current graphic
 
 #### Editing Offsets
 
