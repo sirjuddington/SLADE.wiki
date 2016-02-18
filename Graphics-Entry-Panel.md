@@ -3,7 +3,7 @@
 
 <p align='center'><img src="http://i.imgur.com/vm9cnBS.png" /></p>
 
-The **Graphics Entry Panel** displays graphical entries. There are also various tools to edit graphics, although currently it is not possible to directly edit a graphic using SLADE (eg. 'painting' pixels, etc.)
+The **Graphics Entry Panel** displays graphical entries. There are also various tools to modify graphics, although currently it is not possible to directly edit a graphic using SLADE (eg. 'painting' pixels, etc.)
 
 ### Toolbars
 
@@ -25,11 +25,9 @@ As with other entry panels, the Graphics Entry Panel has a top and bottom toolba
 
 #### Bottom Toolbar
 
-Stuff
-
 ### Offsets
 
-Doom format graphics (and PNGs with a custom grAb chunk) can be given offsets, which are used by the engine to align them (eg. enemy sprites). In general, positive x offsets will move the graphic to the left, and positive y offsets will move the graphic upwards.
+Doom format graphics (and PNGs with a custom grAb chunk) can be given offsets, which are used by the engine to align them on the screen or relative to the actor they are representing (eg. enemy sprites). In general, positive x offsets will move the graphic to the left, and positive y offsets will move the graphic upwards.
 
 The Graphics Entry Panel provides multiple ways to display and edit offsets for graphics that support them.
 
@@ -69,3 +67,17 @@ If you select **Automatic Offsets** to automatically generate offsets, the follo
   * **Monster (GL Friendly)**: This does the same as the option above, but with the y offset set so that the graphic sits exactly on the y origin. This is because some OpenGL source ports will 'cut off' the bottom of monster sprites that are offset below the floor.
   * **Projectile**: This will automatically set the offsets so that they are appropriate for a projectile. The x and y offsets are both set to the middle of the graphic.
   * **HUD/Weapon**: This will automatically set the offsets so that they are appropriate for a HUD weapon. The x offset is set so that the middle of the graphic is at the middle of the 'screen', and the y offset is set so that the bottom of the graphic is at the bottom of the 'screen'. There are three additional HUD/Weapon options - **Doom**, **Heretic** and **Hexen**. These will do the same thing, except that the y offset is set so that the bottom of the graphic is at the top of the status bar for the selected game.
+
+If you select **Set Offsets**, you can directly enter the x and y offsets in the text boxes. If **Relative** is ticked, the offsets entered in the text boxes will be added to the existing graphic offsets. As an example, selecting Relative and entering `5` in the x offset text box will increase the x offset by 5. If Relative was unticked, the x offset would be set to 5 instead.
+
+### Colour Modification Tools
+
+Aside from offsets, SLADE can also modify the colours of a graphic in various ways.
+
+#### Colourise
+
+> example gif of colourise in action
+
+#### Tint
+
+#### Colour Remap
