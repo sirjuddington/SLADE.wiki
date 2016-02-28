@@ -16,13 +16,15 @@ The next step is to download the SLADE sources from GitHub. First up, open Termi
 
 This should download the SLADE sources and put them in the `slade` directory.
 
-#### Optional Step - Switch to the development branch
+#### Optional Step - Switch to the stable branch
 
-If you are so inclined, you can choose to switch to and compile the latest development branch, which will include more cutting-edge features and improvements at the potential cost of stability. To do this, type the following line:
+By default you will be on the *master* branch. As it is the 'in development' branch, it will include more cutting-edge features and improvements at the potential cost of stability.
 
-    git checkout 3.1.1
+If you would rather stick with the latest stable release of SLADE, enter the following command:
 
-This will switch over to the development branch and sources.
+    git checkout stable
+
+This will switch over to the stable branch and sources.
 
 ### Step 3: Compile SLADE
 
