@@ -2,16 +2,6 @@ This page gives a quick rundown of the planned features for upcoming SLADE relea
 
 Features are (generally) listed from highest priority to lowest for each future release, as it is highly likely that some features may be pushed back to a later version than planned. In this case, the lower priority features will be pushed back before higher priority features.
 
-### 3.1.1
-
-**Resource Editor:**  
-* Generic data viewer/editor
-  
-**Map Editor:**  
-* [Slopes preview in 3d mode](https://github.com/sirjuddington/SLADE/issues/171)
-
-[All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.1.1)
-
 ### 3.1.2
 
 **Resource Editor:**  
@@ -56,3 +46,13 @@ Features are (generally) listed from highest priority to lowest for each future 
   * UDMF map support
 
 [All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.1.0)
+
+### 3.1.1
+
+**Resource Editor:**  
+* Generic data viewer/editor
+  
+**Map Editor:**  
+* [Slopes preview in 3d mode](https://github.com/sirjuddington/SLADE/issues/171)
+
+[All Related Issues](https://github.com/sirjuddington/SLADE/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A3.1.1)
