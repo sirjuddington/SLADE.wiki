@@ -76,8 +76,14 @@ Aside from offsets, SLADE can also modify the colours of a graphic in various wa
 
 #### Colourise
 
-> example gif of colourise in action
+> example gif/pic of colourise in action
+
+The **Colourise** function will change the colour of each pixel in the graphic to the selected colour, while keeping the relative brightness.
 
 #### Tint
+
+> example gif/pic of tint in action
+
+The **Tint** function will blend the selected colour with each pixel in the graphic. The tint amount slider determines how strong the applied tint effect is.
 
 #### Colour Remap
