@@ -31,6 +31,7 @@ Start from the fourth step if you already have **Homebrew** installed. But first
 Just a warning: _You must have some experience with **Xcode** and programming in general to do so_.
 
 1. Complete all installation steps.
+   * If you are on Yosemite or higher you will need to build wxWidgets against the LLVM C++ Standard Library (`libc++`). When configuring wxWidgets, try `../configure --enable-debug --with-macosx-version-min=10.10`
 2. Clone **SLADE** [repository](https://github.com/sirjuddington/SLADE) using your favorite Git client or simply from the command line: `cd && git clone https://github.com/sirjuddington/SLADE.git`.
 3. Generate **XCode** project using **CMake.app**. Use **~/SLADE** as a source code path, and **~/SLADE/release** as a binaries path. Press **Configure** button, wait for process to finish, then press **Generate** button. If you don't have **CMake.app** installed, use `cd SLADE && mkdir release && cd release && cmake -GXcode ..` command.
 4. Open **XCode** project located in **SLADE/release** folder, from the **Finder** or by using `open SLADE.xcodeproj` command.
