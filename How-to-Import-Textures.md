@@ -15,7 +15,7 @@ Pictured: an awesome map.
 
 ### Pre-formated texture pack
 
-We have our map, now to add a texture pack. In this tutorial, we'll get [Nick Baker's 5th episode set](http://www.realm667.com/index.php?option=com_content&task=view&id=616&pop=1&page=0&Itemid=152). It's already in the Doom format so it's simpler. Download it and open it with SLADE.
+We have our map, now to add a texture pack. In this tutorial, we'll get [Nick Baker's 5th episode set](https://www.doomworld.com/afterglow/textures/zips/nb5texd2.zip). It's already in the Doom format so it's simpler. Download it and open it with SLADE.
 
 <p align=center><img src=https://github.com/sirjuddington/SLADE/wiki/Images/Tut002/ImportTextures02.png /></p>
 
@@ -49,7 +49,7 @@ You can now browse through the graphics and perhaps modify them further.
 
 ### Turning images into textures
 
-Now this was easy because the 5th episode set is already set up as Doom expects [flat](http://doomwiki.org/wiki/flat)s and [texture](http://doomwiki.org/wiki/texture)s to be set. What to do if instead the texture pack is just a collection of images? We'll see with a second example, using this time the [Adrenix Texture Pack](http://www.realm667.com/index.php?option=com_content&task=view&id=893&pop=1&page=0&Itemid=152), which are textures taken from [Adrenix](http://www.mobygames.com/game/adrenix). Here, the textures are presented in a format compatible with some [source port](http://doomwiki.org/wiki/source%20port)s, notably [ZDoom](http://doomwiki.org/wiki/ZDoom), but not all, so we will see how to convert it to the Doom format.
+Now this was easy because the 5th episode set is already set up as Doom expects [flat](http://doomwiki.org/wiki/flat)s and [texture](http://doomwiki.org/wiki/texture)s to be set. What to do if instead the texture pack is just a collection of images? We'll see with a second example, using this time the [Adrenix Texture Pack](http://www.realm667.com/index.php/en/texture-stock-mainmenu-152-97360/other-sources-styles-mainmenu-155-26369/893-adrenix-texture-pack), which are textures taken from [Adrenix](http://www.mobygames.com/game/adrenix). Here, the textures are presented in a format compatible with some [source port](http://doomwiki.org/wiki/source%20port)s, notably [ZDoom](http://doomwiki.org/wiki/ZDoom), but not all, so we will see how to convert it to the Doom format.
 
 First, download and open the pack.
 
