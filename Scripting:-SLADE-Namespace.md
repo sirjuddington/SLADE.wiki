@@ -102,21 +102,21 @@ Shows a file browser dialog allowing the user to select multiple files and retur
 ---
 ### currentArchive
 
-**Returns** `Archive`
+**Returns** <code>[Archive](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-Archive-Type)</code>
 
 Returns the archive for the currently open tab in the main SLADE window.
 
 ---
 ### currentEntry
 
-**Returns** `ArchiveEntry`
+**Returns** <code>[ArchiveEntry](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-ArchiveEntry-Type)</code>
 
 Returns the currently open entry in the main SLADE window.
 
 ---
 ### currentEntrySelection
 
-**Returns** `ArchiveEntry` array
+**Returns** <code>[ArchiveEntry](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-ArchiveEntry-Type)</code> array
 
 Returns an array of the currently selected entries in the main SLADE window.
 
@@ -132,6 +132,6 @@ Shows the tab for the given archive in the main SLADE window.
 ### showEntry
 
 **Parameters**
-  * `ArchiveEntry` entry: _The entry to show_
+  * <code>[ArchiveEntry](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-ArchiveEntry-Type)</code> entry: _The entry to show_
 
 Shows the given entry in a tab in the main SLADE window.
