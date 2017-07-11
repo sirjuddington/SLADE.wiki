@@ -124,7 +124,7 @@ Returns an array of the currently selected entries in the main SLADE window.
 ### showArchive
 
 **Parameters**
-  * `Archive` archive: _The archive to show_
+  * <code>[Archive](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-Archive-Type)</code> archive: _The archive to show_
 
 Shows the tab for the given archive in the main SLADE window.
 
