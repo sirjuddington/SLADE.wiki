@@ -3,10 +3,11 @@ The `slade` scripting namespace contains a set of functions for general interact
 ---
 ### logMessage
 
+
 **Parameters**
   * `string` message: _The message to print to the log_
 
-Prints a message to the SLADE log
+
 
 **Example**
 
