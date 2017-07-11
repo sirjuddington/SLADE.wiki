@@ -3,11 +3,11 @@ The `slade` scripting namespace contains a set of functions for general interact
 ---
 ### logMessage
 
-
 **Parameters**
   * `string` message: _The message to print to the log_
 
-
+**Description**\
+Writes a message to the SLADE log.
 
 **Example**
 
@@ -18,6 +18,7 @@ The `slade` scripting namespace contains a set of functions for general interact
 
 **Returns** `string`
 
+**Description**\
 Returns the most recently generated error message
 
 ---
@@ -27,6 +28,7 @@ Returns the most recently generated error message
   * `string` title: _The dialog caption_
   * `string` message: _The message to display_
 
+**Description**\
 Shows a simple message dialog
 
 ---
@@ -37,8 +39,9 @@ Shows a simple message dialog
   * `string` message: _The message to display_
   * `string` defaultValue: _The initial default value_
 
-Returns `string`
+**Returns** `string`
 
+**Description**\
 Shows a dialog prompt for the user to enter a string value
 
 ---
@@ -53,6 +56,7 @@ Shows a dialog prompt for the user to enter a string value
 
 **Returns** `number`
 
+**Description**\
 Shows a dialog prompt for the user to enter a numeric value
 
 ---
@@ -64,6 +68,7 @@ Shows a dialog prompt for the user to enter a numeric value
 
 **Returns** `boolean`
 
+**Description**\
 Shows a dialog prompt with 'Yes' and 'No' buttons, returning `true` for yes or `false` for no
 
 ---
@@ -76,13 +81,14 @@ Shows a dialog prompt with 'Yes' and 'No' buttons, returning `true` for yes or `
 
 **Returns** `string`
 
+**Description**\
 Shows a file browser dialog allowing the user to select a file and returns the full path to the selected file. If no file was selected it will return an empty `string`.
 
 The extensions parameter must be in the following format:
 
 > <Type Name 1>|<Extension 1>|<Type Name 2>|<Extension 2>|...
 
-Where <Type Name X> is the name to display in the type selection dropdown, and <Extension> is the wildcard file extension for that type
+Where `<Type Name X>` is the name to display in the type selection dropdown, and `<Extension>` is the wildcard file extension for that type
 
 **Example**
 
@@ -98,6 +104,7 @@ Where <Type Name X> is the name to display in the type selection dropdown, and <
 
 **Returns** `string` array
 
+**Description**\
 Shows a file browser dialog allowing the user to select multiple files and returns an array of full paths to the selected files. If no file was selected it will return an empty array. See **browseFile** above for the formatting of the `extensions` parameter.
 
 ---
@@ -105,6 +112,7 @@ Shows a file browser dialog allowing the user to select multiple files and retur
 
 **Returns** <code>[Archive](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-Archive-Type)</code>
 
+**Description**\
 Returns the archive for the currently open tab in the main SLADE window.
 
 ---
@@ -112,6 +120,7 @@ Returns the archive for the currently open tab in the main SLADE window.
 
 **Returns** <code>[ArchiveEntry](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-ArchiveEntry-Type)</code>
 
+**Description**\
 Returns the currently open entry in the main SLADE window.
 
 ---
@@ -119,6 +128,7 @@ Returns the currently open entry in the main SLADE window.
 
 **Returns** <code>[ArchiveEntry](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-ArchiveEntry-Type)</code> array
 
+**Description**\
 Returns an array of the currently selected entries in the main SLADE window.
 
 ---
@@ -127,6 +137,7 @@ Returns an array of the currently selected entries in the main SLADE window.
 **Parameters**
   * <code>[Archive](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-Archive-Type)</code> archive: _The archive to show_
 
+**Description**\
 Shows the tab for the given archive in the main SLADE window.
 
 ---
@@ -135,4 +146,5 @@ Shows the tab for the given archive in the main SLADE window.
 **Parameters**
   * <code>[ArchiveEntry](https://github.com/sirjuddington/SLADE/wiki/Scripting%3A-ArchiveEntry-Type)</code> entry: _The entry to show_
 
+**Description**\
 Shows the given entry in a tab in the main SLADE window.
