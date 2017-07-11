@@ -1,8 +1,8 @@
 The `slade` scripting namespace contains a set of functions for general interaction with the SLADE application.
 
-### logMessage
+## logMessage
 
-Parameters:
+**Parameters**
   * `string` message: _The message to print to the log_
 
 Prints a message to the SLADE log
@@ -11,23 +11,23 @@ Prints a message to the SLADE log
 
     slade.logMessage('This is a log message')
 
-### globalError
+## globalError
 
-Returns `string`
+**Returns** `string`
 
 Returns the most recently generated error message
 
-### messageBox
+## messageBox
 
-Parameters:
+**Parameters**
   * `string` title: _The dialog caption_
   * `string` message: _The message to display_
 
 Shows a simple message dialog
 
-### promptString
+## promptString
 
-Parameters:
+**Parameters**
   * `string` title: _The dialog caption_
   * `string` message: _The message to display_
   * `string` defaultValue: _The initial default value_
@@ -36,37 +36,37 @@ Returns `string`
 
 Shows a dialog prompt for the user to enter a string value
 
-### promptNumber
+## promptNumber
 
-Parameters:
+**Parameters**
   * `string` title: _The dialog caption_
   * `string` message: _The message to display_
   * `number` defaultValue: _The initial default value_
   * `number` min: _The minimum value allowed_
   * `number` max: _The maximum value allowed_
 
-Returns `number`
+**Returns** `number`
 
 Shows a dialog prompt for the user to enter a numeric value
 
-### promptYesNo
+## promptYesNo
 
-Parameters:
+**Parameters**
   * `string` title: _The dialog caption_
   * `string` message: _The message to display_
 
-Returns `boolean`
+**Returns** `boolean`
 
 Shows a dialog prompt with 'Yes' and 'No' buttons, returning `true` for yes or `false` for no
 
-### browseFile
+## browseFile
 
-Parameters:
+**Parameters**
   * `string` title: _The dialog caption_
   * `string` extensions: _A formatted list of selectable file extensions (see description for format)_
   * `string` filename: _The name of the file to browse for_
 
-Returns `string`
+**Returns** `string`
 
 Shows a file browser dialog allowing the user to select a file and returns the full path to the selected file. If no file was selected it will return an empty `string`.
 
@@ -81,44 +81,44 @@ Where <Type Name X> is the name to display in the type selection dropdown, and <
     local path = slade.browseFile('Select a File', 'Wad Files (*.wad)|*.wad|All Files|*.*', '')
     slade.logMessage('Selected file ' .. path)
 
-### browseFiles
+## browseFiles
 
-Parameters:
+**Parameters**
   * `string` title: _The dialog caption_
   * `string` extensions: _A formatted list of selectable file extensions_
 
-Returns `string` array
+**Returns** `string` array
 
 Shows a file browser dialog allowing the user to select multiple files and returns an array of full paths to the selected files. If no file was selected it will return an empty array. See **browseFile** above for the formatting of the `extensions` parameter.
 
-### currentArchive
+## currentArchive
 
-Returns `Archive`
+**Returns** `Archive`
 
 Returns the archive for the currently open tab in the main SLADE window.
 
-### currentEntry
+## currentEntry
 
-Returns `ArchiveEntry`
+**Returns** `ArchiveEntry`
 
 Returns the currently open entry in the main SLADE window.
 
-### currentEntrySelection
+## currentEntrySelection
 
-Returns `ArchiveEntry` array
+**Returns** `ArchiveEntry` array
 
 Returns an array of the currently selected entries in the main SLADE window.
 
-### showArchive
+## showArchive
 
-Parameters:
+**Parameters**
   * `Archive` archive: _The archive to show_
 
 Shows the tab for the given archive in the main SLADE window.
 
-### showEntry
+## showEntry
 
-Parameters:
+**Parameters**
   * `ArchiveEntry` entry: _The entry to show_
 
 Shows the given entry in a tab in the main SLADE window.
