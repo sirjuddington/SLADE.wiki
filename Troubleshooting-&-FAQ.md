@@ -10,6 +10,6 @@
 
 ## Linux Issues
 
-### Audio from other applications crackles while SLADE is running
+#### Audio from other applications crackles while SLADE is running
 
 This is a known issue with PulseAudio, see here for a potential fix: https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Glitches.2C_skips_or_crackling
