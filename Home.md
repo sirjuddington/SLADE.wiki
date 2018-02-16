@@ -7,7 +7,8 @@
 [Terminology](https://github.com/sirjuddington/SLADE/wiki/Terminology) - Terminology used in SLADE
 
 ### Documentation
-[Tutorials](https://github.com/sirjuddington/SLADE/wiki/Tutorials) - Tutorials on how to do stuff with SLADE
+[Tutorials](https://github.com/sirjuddington/SLADE/wiki/Tutorials) - Tutorials on how to do stuff with SLADE  
+[Troubleshooting & FAQ](https://github.com/sirjuddington/SLADE/wiki/Troubleshooting-%26-FAQ) - See here if you are having any issues with SLADE
 
 ### Advanced Topics
 [Key Bindings](https://github.com/sirjuddington/SLADE/wiki/Key-Bindings) - A list of all the shortcut keys available in the various parts of SLADE  
