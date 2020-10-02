@@ -1,4 +1,5 @@
 <hidewebsite>
+
 ## Contents
 1. [General](map-editor-key-bindings#general)
 1. [General 2D Mode](map-editor-key-bindings#general-2d-mode)
@@ -15,7 +16,9 @@
 1. [3D Mode Things](map-editor-key-bindings#3d-mode-things)
 
 </hidewebsite>
+
 ## General
+
 These shortcuts are either situational or can be used no matter what the current edit mode is.
 
 | Action  | Default Keys | Description |
