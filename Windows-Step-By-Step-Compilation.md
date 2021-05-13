@@ -1,10 +1,10 @@
-This is a basic, step-by-step guide to getting SLADE compiling in Windows, using Visual Studio Community 2015.
+This is a basic, step-by-step guide to getting SLADE compiling in Windows, using Visual Studio Community 2019.
 
 ## 1. Setup and Install Tools
 
 #### Install Visual Studio
 
-Download Visual Studio 2015 Community from [here](http://www.visualstudio.com/downloads). When installing, select 'Custom' installation and make sure to select 'Visual C++', 'Git for Windows' and 'GitHub Extension for Visual Studio'.
+Download Visual Studio 2019 Community from [here](http://www.visualstudio.com/downloads). When installing, select 'Custom' installation and make sure to select 'Visual C++', 'Git for Windows' and 'GitHub Extension for Visual Studio'.
 
 ## 2. Setup Required Libraries
 
@@ -12,7 +12,7 @@ Create a folder somewhere on your hard drive to contain all the libraries and SL
 
 #### wxWidgets
 
-Download the latest wxWidgets (Windows 7z) release from [here](http://wxwidgets.org/downloads) (currently 3.1.0). Extract the 7z to the libs folder, eg. `C:\Dev\Libs\wxWidgets-3.1.0`
+Download the latest wxWidgets (Windows 7z) release from [here](http://wxwidgets.org/downloads) (currently 3.1.5). Extract the 7z to the libs folder, eg. `C:\Dev\Libs\wxWidgets-3.1.0`
 
 Next, open the wxWidgets folder and open the file `build\msw\wx_vc14.sln` within.
 
@@ -20,7 +20,7 @@ On the toolbar there should be a dropdown menu with 'Debug' selected - change th
 
 #### SFML
 
-Download the latest release of SFML from the [SFML website](http://www.sfml-dev.org/download/sfml/2.3.2/). Make sure to get the one for Visual C++ 14 (32 bit).
+Download the latest release of SFML from the [SFML website](https://www.sfml-dev.org/download.php). Make sure to get the one for Visual C++ 15 (32 bit).
 
 Once it has downloaded, extract it to the libs folder, eg. `C:\Dev\Libs`
 
@@ -34,13 +34,13 @@ Go to http://freeimage.sourceforge.net/download.html and download the 'FreeImage
 
 ## 3. Download SLADE Sources
 
-Run Visual Studio 2015. There should be a 'Team Explorer' section somewhere, but if not, open it by selecting 'Team Explorer' in the 'View' menu. In the team explorer section, click the plug icon at the top, 'Connect'. You should now see a 'Local Git Repositories' section.
+Run Visual Studio 2019. There should be a 'Team Explorer' section somewhere, but if not, open it by selecting 'Team Explorer' in the 'View' menu. In the team explorer section, click the plug icon at the top, 'Connect'. You should now see a 'Local Git Repositories' section.
 
 Click 'Clone' and copy+paste the following URL into the text box that appears: `https://github.com/sirjuddington/SLADE.git`. In the path text box below, type or browse to where you want the SLADE sources to be, eg. `C:\Dev\SLADE`. Click 'Clone' to get the sources.
 
 ## 4. Setup and Compile SLADE
 
-Now that we have the sources and git repository set up in Visual Studio, we can open the SLADE solution file and build it. Double-click the newly added repository to switch to it. You should now see the 'Home' at the top of the team explorer section, and two `sln` files in the 'Solutions' section. Double click `SLADE.sln` to open it (not `Slade3.sln`, that one is for Visual Studio 2005).
+Now that we have the sources and git repository set up in Visual Studio, we can open the SLADE solution file and build it. Double-click the newly added repository to switch to it. You should now see the 'Home' at the top of the team explorer section, and two `sln` files in the 'Solutions' section. Double click `SLADE.sln` to open it.
 
 #### Setup library path macros
 
@@ -49,7 +49,7 @@ So that Visual Studio knows where to look for the required libraries we download
 * Select 'View &rarr; Property Manager'
 * Open 'Release | Win32' and double click `Microsoft.Cpp.Win32.user`
 * Under the 'User Macros' section, click 'Add Macro'
-* Enter `WXWIN` for the name, and the directory you extracted fluidsynth to as the value, eg. `C:\Dev\Libs\wxWidgets-3.0.0`
+* Enter `WXWIN` for the name, and the directory you extracted wxWidgets to as the value, eg. `C:\Dev\Libs\wxWidgets-3.1.5`
 * Tick 'Set this macro as an environment variable in the build environment' and click OK
 * Repeat the above 2 steps for `FREEIMAGE` (`C:\Dev\Libs\FreeImage`) and `SFML` (`C:\Dev\Libs\SFML-2.2-VS2013`)
 * Click OK to close the property pages window
