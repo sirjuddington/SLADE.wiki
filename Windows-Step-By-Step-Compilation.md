@@ -42,7 +42,13 @@ Go to https://sourceforge.net/projects/glew/files/glew/2.1.0/glew-2.1.0-win32.zi
 
 #### mpg123
 
-https://sourceforge.net/projects/mpg123/files/
+https://mpg123.de/download.shtml
+
+#### zlib
+
+#### bzlib
+
+#### Lua
 
 ## 3. Download SLADE Sources
 
