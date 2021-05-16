@@ -40,6 +40,10 @@ Go to https://fmt.dev/latest/index.html and download the latest version (7.1.3 a
 
 Go to https://sourceforge.net/projects/glew/files/glew/2.1.0/glew-2.1.0-win32.zip/download to download this library and extract it, like the others, to your Libs folder.
 
+#### mpg123
+
+https://sourceforge.net/projects/mpg123/files/
+
 ## 3. Download SLADE Sources
 
 Run Visual Studio 2019. There should be a 'Team Explorer' section somewhere, but if not, open it by selecting 'Team Explorer' in the 'View' menu. In the team explorer section, click the plug icon at the top, 'Connect'. You should now see a 'Local Git Repositories' section.
