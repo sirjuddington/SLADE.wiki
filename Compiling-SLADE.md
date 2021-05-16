@@ -11,7 +11,7 @@ Gives a simple step-by-step method of setting up and compiling SLADE in Fedora. 
 Gives a basic overview of what is required to compile SLADE on Windows.
 
 **[Windows Step By Step Compilation](https://github.com/sirjuddington/SLADE/wiki/Windows-Step-By-Step-Compilation)**  
-Similarly to the Ubuntu guide above, gives simple step-by-step instructions on how to compile SLADE in Windows using Visual Studio Express 2013.
+Similarly to the Ubuntu guide above, gives simple step-by-step instructions on how to compile SLADE in Windows using Visual Studio Express 2019.
 
 **[Mac OS X Homebrew Compilation & Installation](https://github.com/sirjuddington/SLADE/wiki/Installation-on-OS-X-using-Homebrew)**  
 Step-by-step instructions on how to compile and install SLADE in Mac OS X using the [Homebrew](http://brew.sh/) package manager.
