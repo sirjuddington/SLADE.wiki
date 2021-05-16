@@ -32,6 +32,14 @@ Due to its reliance on GLib, FluidSynth is a huge pain to compile in Windows. Ad
 
 Go to http://freeimage.sourceforge.net/download.html and download the 'FreeImage DLL' zip. Extract this to the libs folder eg. `C:\Dev\Libs`
 
+#### {fmt}
+
+Go to https://fmt.dev/latest/index.html and download the latest version (7.1.3 at the time of writing). Extract this to your Libs folder.
+
+#### GLEW
+
+Go to https://sourceforge.net/projects/glew/files/glew/2.1.0/glew-2.1.0-win32.zip/download to download this library and extract it, like the others, to your Libs folder.
+
 ## 3. Download SLADE Sources
 
 Run Visual Studio 2019. There should be a 'Team Explorer' section somewhere, but if not, open it by selecting 'Team Explorer' in the 'View' menu. In the team explorer section, click the plug icon at the top, 'Connect'. You should now see a 'Local Git Repositories' section.
@@ -54,6 +62,9 @@ So that Visual Studio knows where to look for the required libraries we download
 * Repeat the above 2 steps for `FREEIMAGE` (`C:\Dev\Libs\FreeImage`) and `SFML` (`C:\Dev\Libs\SFML-2.2-VS2013`)
 * Click OK to close the property pages window
 * Right click `Microsoft.Cpp.Win32.user` and select 'Save'
+
+
+* Set up additional include folders for fmt and GLEW
 
 This should set up all the needed macros to compile SLADE
 
