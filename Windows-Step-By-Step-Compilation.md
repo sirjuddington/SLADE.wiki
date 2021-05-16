@@ -63,7 +63,7 @@ So that Visual Studio knows where to look for the required libraries we download
 * Click OK to close the property pages window
 * Right click `Microsoft.Cpp.Win32.user` and select 'Save'
 
-
+* Define a `NOCURL`macro
 * Set up additional include folders for fmt and GLEW
 
 This should set up all the needed macros to compile SLADE
