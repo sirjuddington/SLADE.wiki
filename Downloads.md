@@ -1,13 +1,13 @@
 ## Official Releases
 
-The best place to find the latest releases is the [Downloads Page](http://slade.mancubus.net/index.php?page=downloads) on the SLADE website, as this wiki page may not always be kept fully up to date.
+The best place to find the latest releases is the [Downloads Page](https://linkify.me/Pjehuhw) on the SLADE website, as this wiki page may not always be kept fully up to date.
 
-Alternatively, all releases will also be available for download from the [Releases](https://github.com/sirjuddington/SLADE/releases) page at GitHub.
+Alternatively, all releases will also be available for download from the [Releases](https://linkify.me/Jjq5ad7) page at GitHub.
 
 ### Latest Beta Release
 
 **[SLADE v3.1.1 beta 3](https://github.com/sirjuddington/SLADE/releases/tag/3.1.1_b3)** _(1st February, 2016)_
-* **[Windows (7z)](http://slade.mancubus.net/files/slade_3110_b3.7z)** (See note below)
+* **[Windows (7z)](https://linkify.me/CHoDkUw)** (See note below)
 * **[Mac OSX (dmg)](http://slade.mancubus.net/files/SLADE-3.1.1_b3.dmg)** (Requires OSX 10.6 or newer)
 
 ### Latest Official Release
