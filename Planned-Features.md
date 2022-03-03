@@ -41,4 +41,4 @@ A basic roadmap of features planned for upcoming versions of SLADE can be found 
 
 ## External links
 
-* [Worksheet](https://github.com/sirjuddington/SLADE/blob/master/stuff.txt)
+* [Worksheet](https://github.com/sirjuddington/SLADE/blob/master/misc/stuff.txt)
