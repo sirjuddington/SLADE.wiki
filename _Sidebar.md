@@ -1,1 +1,1 @@
-Latest Release: [3.1.7](https://github.com/sirjuddington/SLADE/releases/tag/3.1.7)
+Latest Release: [3.2.4](https://github.com/sirjuddington/SLADE/releases/tag/3.2.4)
