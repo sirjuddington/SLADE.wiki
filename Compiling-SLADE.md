@@ -7,8 +7,8 @@ Gives a simple step-by-step method of setting up and compiling SLADE in Ubuntu. 
 **[Fedora Step-by-Step Compilation](https://github.com/sirjuddington/SLADE/wiki/Fedora-Step-by-Step-Compilation)**  
 Gives a simple step-by-step method of setting up and compiling SLADE in Fedora. It is probably worthwhile to look through if you are having trouble getting SLADE or some of the libraries to compile in any linux system.
 
-**[Arch Linux Step-by-Step Compilation](https://github.com/sirjuddington/SLADE/wiki/Arch-Linux-Step-by-Step-Compilation)**
-Gives a simple step-by-step method of setting up and compiling SLADE in Arch Linux.
+**[Arch Linux Step-by-Step Compilation](https://github.com/sirjuddington/SLADE/wiki/Arch-Linux-Step-by-Step-Compilation)**  
+Gives a basic overview of what is required to compile SLADE on Arch Linux.
 
 **[Windows Compilation](https://github.com/sirjuddington/SLADE/wiki/Windows-Compilation)**  
 Gives a basic overview of what is required to compile SLADE on Windows.
