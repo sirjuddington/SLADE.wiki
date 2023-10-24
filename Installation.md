@@ -11,7 +11,9 @@ SLADE can be downloaded from the [official site](http://slade.mancubus.net) (off
 No official downloads for SLADE on linux are currently offered, however if you are using a debian based distribution, you can add the [DRD Team Package Repository](http://debian.drdteam.org/) to your package sources using the commands below, if you haven't already:
 
     sudo apt-add-repository 'deb http://debian.drdteam.org/ stable multiverse'
-    wget -O- http://debian.drdteam.org/drdteam.gpg | sudo apt-key add -
+    sudo mkdir -p /etc/apt/keyrings
+    sudo wget http://debian.drdteam.org/drdteam.gpg -P /etc/apt/keyrings
+    sudo echo -e "\ndeb [signed-by=/etc/apt/keyrings/drdteam.gpg] http://debian.drdteam.org/ stable multiverse" >> /etc/apt/sources.list
 
 ## Installing SLADE
 
