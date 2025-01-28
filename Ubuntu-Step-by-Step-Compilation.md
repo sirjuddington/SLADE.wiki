@@ -4,7 +4,7 @@ This section will detail how to compile SLADE in Ubuntu (and probably anything e
 
 First things first, we'll need to install all the libraries and tools required by SLADE and wxWidgets. Open a terminal window and type the following line:
 
-    sudo apt install build-essential git cmake libfreeimage-dev libwxgtk3.2-dev libwxgtk-webview3.2-dev libftgl-dev libgtk-3-dev libfluidsynth-dev libsfml-dev liblua5.4-dev
+    sudo apt install build-essential git cmake libfreeimage-dev libwxgtk3.2-dev libwxgtk-webview3.2-dev libftgl-dev libfluidsynth-dev libsfml-dev liblua5.4-dev ninja-build
 
 If any of the above libraries can't be found, try running `apt-cache search <libname>`, as the library name may have changed or updated since this was written.
 
@@ -21,9 +21,7 @@ This should download the SLADE sources and put them in the `slade` directory.
 Finally, enter the following commands to compile SLADE (using CMake):
 
     cd slade/dist
-    cmake ..
-    make
-
-> To speed up compilation if you have a multi-core processor, add `-j X` after `make` where X is the number of cores your CPU has
+    cmake .. -G Ninja
+    cmake --build .
 
 And that should be it, you should now be able to run SLADE by entering `./slade` in the terminal window (from the SLADE directory).
