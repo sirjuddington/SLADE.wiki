@@ -1,1 +1,3 @@
-Latest Release: [3.2.9](https://github.com/sirjuddington/SLADE/releases/tag/3.2.9)
+[SLADE Homepage](https://slade.mancubus.net)
+
+[Latest Release](https://github.com/sirjuddington/SLADE/releases/latest)
